@@ -1,0 +1,1684 @@
+{
+ "version": "2026-12-30b",
+ "inicioReto": "2026-12-30",
+ "canal": "https://www.youtube.com/@Miercolesdepreguntas",
+ "videos": [
+  {
+   "id": "la-frase-de-sheldon-cooper",
+   "titulo": "La frase de Sheldon Cooper",
+   "url": "https://www.youtube.com/shorts/PU-cul9L9YQ",
+   "publicado": true
+  },
+  {
+   "id": "pasto-artificial-y-el-tendon-de-aquiles",
+   "titulo": "Pasto artificial y el tendón de Aquiles",
+   "url": "https://www.youtube.com/shorts/RwnNiwSAgR4",
+   "publicado": true
+  },
+  {
+   "id": "la-ciencia-de-la-perfeccion",
+   "titulo": "La ciencia de la perfección",
+   "url": "",
+   "publicado": false
+  },
+  {
+   "id": "nos-estamos-convirtiendo-en-los-juegos-d",
+   "titulo": "¿Nos estamos convirtiendo en Los juegos del hambre?",
+   "url": "",
+   "publicado": false
+  },
+  {
+   "id": "impactos-en-la-cabeza-en-el-football-inf",
+   "titulo": "Impactos en la cabeza en el football infantil",
+   "url": "https://www.youtube.com/shorts/nuqLAzC1t-Q",
+   "publicado": true
+  },
+  {
+   "id": "tu-cabeza-es-mas-vieja-que-tus-pies",
+   "titulo": "Tu cabeza es más vieja que tus pies",
+   "url": "https://www.youtube.com/shorts/W_SE49hBvV8",
+   "publicado": true
+  },
+  {
+   "id": "icecube-y-el-nobel-de-fisica-2026",
+   "titulo": "IceCube y el Nobel de Física 2026",
+   "url": "https://www.youtube.com/shorts/RddGA6yZKp0",
+   "publicado": true
+  },
+  {
+   "id": "optogenetica-y-el-nobel-de-medicina-2026",
+   "titulo": "Optogenética y el Nobel de Medicina 2026",
+   "url": "https://www.youtube.com/shorts/jaZPkbRUEiM",
+   "publicado": true
+  },
+  {
+   "id": "el-aire-acondicionado-de-barro",
+   "titulo": "El aire acondicionado de barro",
+   "url": "https://www.youtube.com/shorts/WXvN_P1ZHow",
+   "publicado": true
+  },
+  {
+   "id": "te-pones-litros-de-aire-al-vestirte",
+   "titulo": "Te pones litros de aire al vestirte",
+   "url": "https://www.youtube.com/shorts/NgMb845WPK8",
+   "publicado": true
+  },
+  {
+   "id": "la-gran-cinta-transportadora-oceanica",
+   "titulo": "La gran cinta transportadora oceánica",
+   "url": "https://www.youtube.com/shorts/35DOChuqVlE",
+   "publicado": true
+  },
+  {
+   "id": "por-que-se-mueve-la-ouija",
+   "titulo": "¿Por qué se mueve la ouija?",
+   "url": "https://www.youtube.com/shorts/v2oUROoHIy4",
+   "publicado": true
+  },
+  {
+   "id": "la-fisica-puede-explicar-a-los-fantasmas",
+   "titulo": "¿La física puede explicar a los fantasmas?",
+   "url": "https://www.youtube.com/shorts/vVYYeZnB07w",
+   "publicado": true
+  },
+  {
+   "id": "quiralidad-y-el-nobel-de-quimica-2026",
+   "titulo": "Quiralidad y el Nobel de Química 2026",
+   "url": "https://www.youtube.com/shorts/G6sOultYNxc",
+   "publicado": true
+  },
+  {
+   "id": "kekule-la-serpiente-y-el-benceno",
+   "titulo": "Kekulé, la serpiente y el benceno",
+   "url": "https://www.youtube.com/shorts/YnSCqBAAoIw",
+   "publicado": true
+  },
+  {
+   "id": "la-calabaza-de-halloween-era-un-nabo",
+   "titulo": "La calabaza de Halloween era un nabo",
+   "url": "https://www.youtube.com/shorts/13AmlLqFKdk",
+   "publicado": true
+  },
+  {
+   "id": "a-la-humanidad-le-quedan-solo-50-anos",
+   "titulo": "¿A la humanidad le quedan solo 50 años?",
+   "url": "https://www.youtube.com/shorts/A3KryfbHZ3A",
+   "publicado": true
+  },
+  {
+   "id": "serie-covid-1-3-como-comenzo-la-pandemia",
+   "titulo": "Serie COVID 1/3: ¿Cómo comenzó la pandemia?",
+   "url": "https://www.youtube.com/shorts/lywprbwKWpY",
+   "publicado": true
+  },
+  {
+   "id": "serie-covid-2-3-las-vacunas-funcionaron",
+   "titulo": "Serie COVID 2/3: ¿Las vacunas funcionaron?",
+   "url": "https://www.youtube.com/shorts/V-sQDIndfhA",
+   "publicado": true
+  },
+  {
+   "id": "serie-covid-3-3-covid-prolongado",
+   "titulo": "Serie COVID 3/3: COVID prolongado",
+   "url": "https://www.youtube.com/shorts/qfgLyzz2_8g",
+   "publicado": true
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "la-frase-de-sheldon-cooper-1",
+   "video": "la-frase-de-sheldon-cooper",
+   "q": "En física cuántica, ¿qué ayuda a calcular una \"amplitud\"?",
+   "o": [
+    "Qué tan probable es que unas partículas interactúen",
+    "La temperatura de una estrella",
+    "La velocidad de la luz en el vacío",
+    "El tamaño de un átomo"
+   ],
+   "c": 0,
+   "e": "Es la herramienta matemática para calcular la probabilidad de que unas partículas interactúen con otras."
+  },
+  {
+   "id": "la-frase-de-sheldon-cooper-2",
+   "video": "la-frase-de-sheldon-cooper",
+   "q": "¿Qué problema aparece cuando los cálculos tienen diagramas con \"bucles\"?",
+   "o": [
+    "Las partículas desaparecen",
+    "Los cálculos pueden producir infinitos",
+    "La gravedad se vuelve negativa",
+    "El tiempo corre hacia atrás"
+   ],
+   "c": 1,
+   "e": "Entre más complejas son las interacciones, más bucles aparecen y los cálculos pueden dar resultados infinitos."
+  },
+  {
+   "id": "la-frase-de-sheldon-cooper-3",
+   "video": "la-frase-de-sheldon-cooper",
+   "q": "Cuando Sheldon habla de \"propiedades ultravioletas\", ¿a qué se refiere?",
+   "o": [
+    "A la luz de las lámparas UV",
+    "A la radiación del Sol que quema la piel",
+    "A lo que pasa a energías altísimas y distancias pequeñísimas",
+    "A colores invisibles para el ojo humano"
+   ],
+   "c": 2,
+   "e": "En física, \"ultravioleta\" se refiere a energías extremas, justo donde nuestras teorías empiezan a romperse."
+  },
+  {
+   "id": "la-frase-de-sheldon-cooper-4",
+   "video": "la-frase-de-sheldon-cooper",
+   "q": "¿Qué dos teorías \"no se llevan bien\" cuando intentamos unirlas?",
+   "o": [
+    "La electricidad y el magnetismo",
+    "La gravedad de Einstein y la mecánica cuántica",
+    "La evolución y la genética",
+    "La termodinámica y la óptica"
+   ],
+   "c": 1,
+   "e": "Unirlas es uno de los grandes problemas abiertos de la física. Electricidad y magnetismo sí se unificaron: el electromagnetismo."
+  },
+  {
+   "id": "la-frase-de-sheldon-cooper-5",
+   "video": "la-frase-de-sheldon-cooper",
+   "q": "¿Quién desarrolló la teoría de twistores?",
+   "o": [
+    "Stephen Hawking",
+    "Albert Einstein",
+    "Roger Penrose",
+    "Richard Feynman"
+   ],
+   "c": 2,
+   "e": "Roger Penrose: una forma de ver el espacio-tiempo y las partículas que simplificó cálculos monstruosos."
+  },
+  {
+   "id": "pasto-artificial-y-el-tendon-de-aquiles-1",
+   "video": "pasto-artificial-y-el-tendon-de-aquiles",
+   "q": "¿Qué une el tendón de Aquiles?",
+   "o": [
+    "La rodilla con la cadera",
+    "Los músculos de la pantorrilla con el talón",
+    "El tobillo con los dedos del pie",
+    "El muslo con la rodilla"
+   ],
+   "c": 1,
+   "e": "Conecta la pantorrilla con el talón y transmite fuerzas enormes cuando corres y saltas."
+  },
+  {
+   "id": "pasto-artificial-y-el-tendon-de-aquiles-2",
+   "video": "pasto-artificial-y-el-tendon-de-aquiles",
+   "q": "Según la investigación de la NFL de 2019, ¿cuánto más frecuentes eran las lesiones de las piernas por jugada en césped sintético?",
+   "o": [
+    "6%",
+    "16%",
+    "36%",
+    "60%"
+   ],
+   "c": 1,
+   "e": "Las lesiones de las extremidades inferiores fueron un 16% más frecuentes por jugada en pasto artificial."
+  },
+  {
+   "id": "pasto-artificial-y-el-tendon-de-aquiles-3",
+   "video": "pasto-artificial-y-el-tendon-de-aquiles",
+   "q": "Al girar o frenar, ¿qué puede causar demasiada fricción entre los tacos y el suelo?",
+   "o": [
+    "Que resbales con más facilidad",
+    "Que el zapato se caliente y se rompa",
+    "Que aumenten las fuerzas que soportan tus articulaciones",
+    "Que bajes tu velocidad máxima"
+   ],
+   "c": 2,
+   "e": "Necesitas fricción para impulsarte, pero demasiada resistencia al girar manda la fuerza a tobillos y rodillas."
+  },
+  {
+   "id": "pasto-artificial-y-el-tendon-de-aquiles-4",
+   "video": "pasto-artificial-y-el-tendon-de-aquiles",
+   "q": "¿Qué encontraron los estudios sobre la ruptura del Aquiles y el tipo de pasto?",
+   "o": [
+    "Que en artificial ocurre el doble",
+    "Que solo ocurre en pasto artificial",
+    "Que es más común en pasto natural",
+    "Que no hay una relación estadísticamente significativa"
+   ],
+   "c": 3,
+   "e": "La tasa fue prácticamente la misma en ambas superficies. El artificial puede aumentar las fuerzas, pero no se ha demostrado que cause más rupturas."
+  },
+  {
+   "id": "pasto-artificial-y-el-tendon-de-aquiles-5",
+   "video": "pasto-artificial-y-el-tendon-de-aquiles",
+   "q": "Muchos jugadores describen la ruptura del Aquiles como si…",
+   "o": [
+    "Les diera un calambre en el muslo",
+    "Alguien les diera una patada por detrás del tobillo",
+    "Se les torciera la rodilla",
+    "Pisaran algo filoso"
+   ],
+   "c": 1,
+   "e": "Es la sensación típica, aunque nadie te haya tocado."
+  },
+  {
+   "id": "la-ciencia-de-la-perfeccion-1",
+   "video": "la-ciencia-de-la-perfeccion",
+   "q": "¿Por qué el marcador mostró 1.00 cuando Nadia Comăneci sacó su primer 10 en 1976?",
+   "o": [
+    "Los jueces se equivocaron al teclear",
+    "La máquina no estaba preparada para mostrar un 10",
+    "El 1.00 era la calificación máxima de la época",
+    "Hubo un apagón en el estadio"
+   ],
+   "c": 1,
+   "e": "Nadie esperaba un 10 perfecto, así que el marcador no podía mostrarlo."
+  },
+  {
+   "id": "la-ciencia-de-la-perfeccion-2",
+   "video": "la-ciencia-de-la-perfeccion",
+   "q": "¿Cuántos 10 perfectos consiguió Nadia en total en Montreal 1976?",
+   "o": [
+    "1",
+    "3",
+    "5",
+    "7"
+   ],
+   "c": 3,
+   "e": "El primero en barras asimétricas y otros seis durante esos Juegos."
+  },
+  {
+   "id": "la-ciencia-de-la-perfeccion-3",
+   "video": "la-ciencia-de-la-perfeccion",
+   "q": "En un giro aéreo, ¿qué pasa si la gimnasta acerca su cuerpo al eje de rotación?",
+   "o": [
+    "Gira más lento",
+    "Gira más rápido",
+    "Deja de girar",
+    "Cae más rápido"
+   ],
+   "c": 1,
+   "e": "Reduce su momento de inercia y, por la conservación del momento angular, gira más rápido."
+  },
+  {
+   "id": "la-ciencia-de-la-perfeccion-4",
+   "video": "la-ciencia-de-la-perfeccion",
+   "q": "¿Qué parte del cuerpo detecta los movimientos de la cabeza?",
+   "o": [
+    "El cerebelo",
+    "La médula espinal",
+    "El sistema vestibular, en el oído interno",
+    "La retina"
+   ],
+   "c": 2,
+   "e": "El sistema vestibular detecta los movimientos de la cabeza; el cerebelo predice y corrige movimientos."
+  },
+  {
+   "id": "la-ciencia-de-la-perfeccion-5",
+   "video": "la-ciencia-de-la-perfeccion",
+   "q": "Según la revisión de 2025, ¿en qué momento se notó más el control neuromuscular de las gimnastas?",
+   "o": [
+    "Al correr",
+    "Al aterrizar",
+    "Al estirarse",
+    "Al saltar en trampolín"
+   ],
+   "c": 1,
+   "e": "Frente a personas sin entrenamiento, mostraron un control superior, sobre todo en los aterrizajes."
+  },
+  {
+   "id": "nos-estamos-convirtiendo-en-los-juegos-d-1",
+   "video": "nos-estamos-convirtiendo-en-los-juegos-d",
+   "q": "¿Qué estaba viendo Suzanne Collins cuando se le ocurrió Los juegos del hambre?",
+   "o": [
+    "Una película de gladiadores",
+    "Un reality de jóvenes compitiendo por dinero e imágenes de la guerra de Irak",
+    "Un partido de futbol americano",
+    "Un documental sobre la antigua Roma"
+   ],
+   "c": 1,
+   "e": "Al cambiar de canal, el reality y las imágenes de guerra se mezclaron en su imaginación."
+  },
+  {
+   "id": "nos-estamos-convirtiendo-en-los-juegos-d-2",
+   "video": "nos-estamos-convirtiendo-en-los-juegos-d",
+   "q": "¿Qué significa la expresión latina \"Panem et circenses\"?",
+   "o": [
+    "Pan y circo",
+    "Paz y guerra",
+    "Poder y gloria",
+    "Pueblo y gobierno"
+   ],
+   "c": 0,
+   "e": "Critica a una sociedad que se distrae o conforma con espectáculos y beneficios materiales. De ahí viene el nombre de Panem."
+  },
+  {
+   "id": "nos-estamos-convirtiendo-en-los-juegos-d-3",
+   "video": "nos-estamos-convirtiendo-en-los-juegos-d",
+   "q": "¿Qué significa la palabra alemana \"Schadenfreude\"?",
+   "o": [
+    "Miedo a perder",
+    "Placer ante la desgracia ajena",
+    "Vergüenza ajena",
+    "Envidia de la fama"
+   ],
+   "c": 1,
+   "e": "Suele aparecer cuando creemos que alguien arrogante recibió una lección o cuando pierde un rival."
+  },
+  {
+   "id": "nos-estamos-convirtiendo-en-los-juegos-d-4",
+   "video": "nos-estamos-convirtiendo-en-los-juegos-d",
+   "q": "¿Qué es una relación parasocial?",
+   "o": [
+    "Una amistad que nace en redes sociales",
+    "Un vínculo emocional con una figura pública que no nos conoce",
+    "Una alianza entre concursantes",
+    "Un grupo de fans organizado"
+   ],
+   "c": 1,
+   "e": "Tras semanas viéndolo, sentimos cercano a alguien que ni sabe que existimos. Por eso defenderlo se siente como defender a un amigo."
+  },
+  {
+   "id": "nos-estamos-convirtiendo-en-los-juegos-d-5",
+   "video": "nos-estamos-convirtiendo-en-los-juegos-d",
+   "q": "Según el estudio publicado en PNAS en 2017, ¿qué tipo de publicaciones se difundían más?",
+   "o": [
+    "Las que tenían más fotos",
+    "Las que usaban lenguaje con emociones morales",
+    "Las más cortas",
+    "Las publicadas de noche"
+   ],
+   "c": 1,
+   "e": "El lenguaje cargado de emociones morales tendía a compartirse más."
+  },
+  {
+   "id": "nos-estamos-convirtiendo-en-los-juegos-d-6",
+   "video": "nos-estamos-convirtiendo-en-los-juegos-d",
+   "q": "¿Qué es el sesgo del superviviente?",
+   "o": [
+    "Creer que siempre gana el más fuerte",
+    "Fijarnos solo en quienes lo lograron e ignorar a quienes quedaron fuera",
+    "Recordar solo lo malo",
+    "Confiar más en los expertos"
+   ],
+   "c": 1,
+   "e": "Vemos la historia del ganador, pero casi nunca la de todos los que hicieron sacrificios parecidos y no ganaron."
+  },
+  {
+   "id": "nos-estamos-convirtiendo-en-los-juegos-d-7",
+   "video": "nos-estamos-convirtiendo-en-los-juegos-d",
+   "q": "De cada 100 personas nacidas en el 20% de hogares con menos recursos en México, ¿cuántas llegan al 20% más alto?",
+   "o": [
+    "2",
+    "10",
+    "20",
+    "35"
+   ],
+   "c": 0,
+   "e": "Solo 2 de cada 100, según el informe de movilidad social del Centro de Estudios Espinosa Yglesias."
+  },
+  {
+   "id": "nos-estamos-convirtiendo-en-los-juegos-d-8",
+   "video": "nos-estamos-convirtiendo-en-los-juegos-d",
+   "q": "¿Qué negocio de MrBeast ganó dinero en 2024 mientras su negocio de medios tuvo pérdidas?",
+   "o": [
+    "Sus hamburguesas",
+    "Su marca de chocolates Feastables",
+    "Sus videojuegos",
+    "Su línea de ropa"
+   ],
+   "c": 1,
+   "e": "Según documentos reportados por Bloomberg, Feastables vendió unos 250 millones de dólares, mientras el negocio de medios perdió cerca de 80 millones."
+  },
+  {
+   "id": "impactos-en-la-cabeza-en-el-football-inf-1",
+   "video": "impactos-en-la-cabeza-en-el-football-inf",
+   "q": "Según el estudio de 2023 en Nature Communications, ¿cuál fue la aceleración lineal promedio en los impactos de los jugadores infantiles?",
+   "o": [
+    "2.6 g",
+    "10.3 g",
+    "20.6 g",
+    "60 g"
+   ],
+   "c": 2,
+   "e": "20.6 g, la misma que en los universitarios. Aunque son más pequeños, los golpes pueden ser comparables."
+  },
+  {
+   "id": "impactos-en-la-cabeza-en-el-football-inf-2",
+   "video": "impactos-en-la-cabeza-en-el-football-inf",
+   "q": "¿Qué miden los \"g\" en un sensor de impactos?",
+   "o": [
+    "El daño cerebral",
+    "La aceleración",
+    "La temperatura",
+    "El peso del jugador"
+   ],
+   "c": 1,
+   "e": "Miden aceleración, no lesión cerebral. Mismo número de g no significa el mismo daño."
+  },
+  {
+   "id": "impactos-en-la-cabeza-en-el-football-inf-3",
+   "video": "impactos-en-la-cabeza-en-el-football-inf",
+   "q": "¿Un impacto repetitivo en la cabeza siempre provoca síntomas de conmoción?",
+   "o": [
+    "Sí, siempre",
+    "No, puede ocurrir sin síntomas",
+    "Solo en adultos",
+    "Solo si el casco se rompe"
+   ],
+   "c": 1,
+   "e": "El CDC explica que pueden ocurrir sin síntomas. Por eso importa contar todos los golpes, no solo el fuerte."
+  },
+  {
+   "id": "impactos-en-la-cabeza-en-el-football-inf-4",
+   "video": "impactos-en-la-cabeza-en-el-football-inf",
+   "q": "Según el CDC, ¿cuántas veces más impactos en la cabeza recibieron los niños de tackle que los de flag football?",
+   "o": [
+    "2 veces",
+    "5 veces",
+    "15 veces",
+    "100 veces"
+   ],
+   "c": 2,
+   "e": "Alrededor de 15 veces más. El tocho bandera reduce muchísimo la exposición."
+  },
+  {
+   "id": "impactos-en-la-cabeza-en-el-football-inf-5",
+   "video": "impactos-en-la-cabeza-en-el-football-inf",
+   "q": "¿Con qué enfermedad cerebral se relaciona la exposición prolongada a impactos repetitivos en la cabeza?",
+   "o": [
+    "Epilepsia",
+    "Meningitis",
+    "Migraña",
+    "Encefalopatía traumática crónica (CTE)"
+   ],
+   "c": 3,
+   "e": "La CTE se ha relacionado con años de golpes repetidos en la cabeza, como en el futbol americano."
+  },
+  {
+   "id": "tu-cabeza-es-mas-vieja-que-tus-pies-1",
+   "video": "tu-cabeza-es-mas-vieja-que-tus-pies",
+   "q": "¿Qué teoría explica que la gravedad afecta el paso del tiempo?",
+   "o": [
+    "La teoría de la evolución",
+    "La relatividad general de Einstein",
+    "La mecánica cuántica",
+    "La teoría del Big Bang"
+   ],
+   "c": 1,
+   "e": "Según la relatividad general, la gravedad deforma el tiempo: cerca de una masa grande, el tiempo pasa más lento."
+  },
+  {
+   "id": "tu-cabeza-es-mas-vieja-que-tus-pies-2",
+   "video": "tu-cabeza-es-mas-vieja-que-tus-pies",
+   "q": "Mientras más cerca estás del centro de la Tierra, el tiempo…",
+   "o": [
+    "Pasa más rápido",
+    "Pasa más lento",
+    "Se detiene",
+    "No cambia"
+   ],
+   "c": 1,
+   "e": "Por eso los pies, más cerca del centro del planeta, envejecen un poquito más lento que la cabeza."
+  },
+  {
+   "id": "tu-cabeza-es-mas-vieja-que-tus-pies-3",
+   "video": "tu-cabeza-es-mas-vieja-que-tus-pies",
+   "q": "Cuando estás de pie, ¿qué parte de tu cuerpo envejece más lento?",
+   "o": [
+    "La cabeza",
+    "El corazón",
+    "Los pies",
+    "Las manos"
+   ],
+   "c": 2,
+   "e": "Los pies están más cerca del centro de la Tierra, así que para ellos el tiempo pasa un poquito más lento."
+  },
+  {
+   "id": "tu-cabeza-es-mas-vieja-que-tus-pies-4",
+   "video": "tu-cabeza-es-mas-vieja-que-tus-pies",
+   "q": "Para una persona de 1.70 m que vive 80 años, ¿cuánto más vieja sería su cabeza que sus pies?",
+   "o": [
+    "Medio día",
+    "Medio segundo",
+    "Medio milisegundo",
+    "Medio microsegundo"
+   ],
+   "c": 3,
+   "e": "Cerca de medio microsegundo, es decir, medio millonésimo de segundo. Es real, pero absurdamente pequeño."
+  },
+  {
+   "id": "tu-cabeza-es-mas-vieja-que-tus-pies-5",
+   "video": "tu-cabeza-es-mas-vieja-que-tus-pies",
+   "q": "¿Con qué instrumentos se ha medido este efecto a distancias diminutas?",
+   "o": [
+    "Relojes de arena",
+    "Relojes atómicos",
+    "Cronómetros deportivos",
+    "Telescopios"
+   ],
+   "c": 1,
+   "e": "Los relojes atómicos son tan precisos que detectan la diferencia aunque estén separados por distancias muy pequeñas."
+  },
+  {
+   "id": "icecube-y-el-nobel-de-fisica-2026-1",
+   "video": "icecube-y-el-nobel-de-fisica-2026",
+   "q": "¿Quién ganó el Premio Nobel de Física 2026?",
+   "o": [
+    "Francis Halzen",
+    "Karl Deisseroth",
+    "Kip Thorne",
+    "Roger Penrose"
+   ],
+   "c": 0,
+   "e": "Por sus contribuciones al observatorio IceCube y el descubrimiento de neutrinos de alta energía que vienen del espacio."
+  },
+  {
+   "id": "icecube-y-el-nobel-de-fisica-2026-2",
+   "video": "icecube-y-el-nobel-de-fisica-2026",
+   "q": "¿Qué convirtieron en telescopio en el observatorio IceCube?",
+   "o": [
+    "Una montaña de los Andes",
+    "Un kilómetro cúbico de hielo de la Antártida",
+    "Un lago en Siberia",
+    "Una mina en Sudáfrica"
+   ],
+   "c": 1,
+   "e": "Está enterrado entre unos 1,450 y 2,450 metros bajo el hielo del Polo Sur."
+  },
+  {
+   "id": "icecube-y-el-nobel-de-fisica-2026-3",
+   "video": "icecube-y-el-nobel-de-fisica-2026",
+   "q": "¿Cuántos sensores de luz tiene IceCube?",
+   "o": [
+    "516",
+    "1,450",
+    "5,160",
+    "51,600"
+   ],
+   "c": 2,
+   "e": "5,160 sensores esperan los rarísimos destellos que deja un neutrino."
+  },
+  {
+   "id": "icecube-y-el-nobel-de-fisica-2026-4",
+   "video": "icecube-y-el-nobel-de-fisica-2026",
+   "q": "¿Por qué los neutrinos son tan valiosos para estudiar el universo?",
+   "o": [
+    "Porque brillan mucho",
+    "Porque atraviesan casi todo y viajan sin desviarse",
+    "Porque solo vienen de la Luna",
+    "Porque son muy pesados"
+   ],
+   "c": 1,
+   "e": "La luz se bloquea con polvo y los rayos cósmicos se desvían con campos magnéticos; los neutrinos llegan casi sin alterarse."
+  },
+  {
+   "id": "icecube-y-el-nobel-de-fisica-2026-5",
+   "video": "icecube-y-el-nobel-de-fisica-2026",
+   "q": "¿Qué captan los sensores de IceCube cuando un neutrino choca con un núcleo atómico en el hielo?",
+   "o": [
+    "Un sonido muy agudo",
+    "Un pequeño destello de luz",
+    "Un cambio de temperatura",
+    "Una vibración del suelo"
+   ],
+   "c": 1,
+   "e": "Las partículas que produce el choque generan un pequeño destello y los sensores lo detectan."
+  },
+  {
+   "id": "optogenetica-y-el-nobel-de-medicina-2026-1",
+   "video": "optogenetica-y-el-nobel-de-medicina-2026",
+   "q": "¿Cómo se llama el alga microscópica que nos enseñó a encender neuronas con luz?",
+   "o": [
+    "Spirulina platensis",
+    "Chlamydomonas reinhardtii",
+    "Euglena gracilis",
+    "Volvox carteri"
+   ],
+   "c": 1,
+   "e": "Usa proteínas sensibles a la luz para saber hacia dónde moverse."
+  },
+  {
+   "id": "optogenetica-y-el-nobel-de-medicina-2026-2",
+   "video": "optogenetica-y-el-nobel-de-medicina-2026",
+   "q": "¿Cómo se llaman las proteínas sensibles a la luz que usa esa alga?",
+   "o": [
+    "Hemoglobinas",
+    "Canalrodopsinas",
+    "Queratinas",
+    "Insulinas"
+   ],
+   "c": 1,
+   "e": "En inglés se llaman channelrhodopsins."
+  },
+  {
+   "id": "optogenetica-y-el-nobel-de-medicina-2026-3",
+   "video": "optogenetica-y-el-nobel-de-medicina-2026",
+   "q": "¿Qué hace una canalrodopsina cuando recibe un fotón?",
+   "o": [
+    "Se destruye",
+    "Cambia de forma y abre un canal que deja pasar iones",
+    "Produce oxígeno",
+    "Emite luz de otro color"
+   ],
+   "c": 1,
+   "e": "El paso de iones cambia el voltaje de la célula, como un interruptor."
+  },
+  {
+   "id": "optogenetica-y-el-nobel-de-medicina-2026-4",
+   "video": "optogenetica-y-el-nobel-de-medicina-2026",
+   "q": "¿Cómo se llama la técnica que hace que neuronas específicas respondan a la luz?",
+   "o": [
+    "Fotosíntesis",
+    "Optogenética",
+    "Resonancia magnética",
+    "Electroencefalografía"
+   ],
+   "c": 1,
+   "e": "Con ingeniería genética se ponen neuronas bajo control de la luz para activarlas o inhibirlas con gran precisión."
+  },
+  {
+   "id": "optogenetica-y-el-nobel-de-medicina-2026-5",
+   "video": "optogenetica-y-el-nobel-de-medicina-2026",
+   "q": "¿Quiénes ganaron el Premio Nobel de Medicina 2026?",
+   "o": [
+    "Karl Deisseroth, Peter Hegemann y Georg Nagel",
+    "Henri Kagan y Kenso Soai",
+    "Watson, Crick y Wilkins",
+    "Jennifer Doudna y Emmanuelle Charpentier"
+   ],
+   "c": 0,
+   "e": "Por sus descubrimientos sobre canales iónicos activados por luz y la optogenética. Doudna y Charpentier ganaron el de Química 2020 por CRISPR."
+  },
+  {
+   "id": "el-aire-acondicionado-de-barro-1",
+   "video": "el-aire-acondicionado-de-barro",
+   "q": "¿En qué país se desarrolló el aire acondicionado de barro, agua y energía solar?",
+   "o": [
+    "Egipto",
+    "India",
+    "Camerún",
+    "México"
+   ],
+   "c": 2,
+   "e": "Fue desarrollado en Camerún."
+  },
+  {
+   "id": "el-aire-acondicionado-de-barro-2",
+   "video": "el-aire-acondicionado-de-barro",
+   "q": "En lugar de los refrigerantes de un aire acondicionado convencional, ¿qué usa este sistema?",
+   "o": [
+    "Hielo seco",
+    "Arcilla húmeda (tubos de terracota)",
+    "Gas helio",
+    "Sal de mar"
+   ],
+   "c": 1,
+   "e": "El agua moja unos tubos de terracota y la evaporación hace el trabajo de enfriar."
+  },
+  {
+   "id": "el-aire-acondicionado-de-barro-3",
+   "video": "el-aire-acondicionado-de-barro",
+   "q": "¿Qué pasa cuando el agua se evapora de la terracota?",
+   "o": [
+    "Calienta el aire",
+    "Absorbe calor del aire",
+    "Produce electricidad",
+    "Hace más húmeda la arcilla"
+   ],
+   "c": 1,
+   "e": "Para evaporarse, el agua necesita energía y la toma del aire en forma de calor. Por eso el aire sale más fresco."
+  },
+  {
+   "id": "el-aire-acondicionado-de-barro-4",
+   "video": "el-aire-acondicionado-de-barro",
+   "q": "¿Qué ocurre en tu cuerpo con el mismo principio físico?",
+   "o": [
+    "Te da hambre",
+    "El sudor que se evapora enfría tu piel",
+    "Te salen ampollas",
+    "Te da sueño"
+   ],
+   "c": 1,
+   "e": "El sudor, al evaporarse, se lleva calor de tu piel: es enfriamiento por evaporación."
+  },
+  {
+   "id": "el-aire-acondicionado-de-barro-5",
+   "video": "el-aire-acondicionado-de-barro",
+   "q": "¿En qué tipo de lugar funcionan mejor estos sistemas de enfriamiento por evaporación?",
+   "o": [
+    "Calientes y húmedos",
+    "Calientes y secos",
+    "Fríos y nevados",
+    "Bajo el agua"
+   ],
+   "c": 1,
+   "e": "Si el aire ya tiene mucha humedad, al agua le cuesta más evaporarse y el sistema enfría menos."
+  },
+  {
+   "id": "te-pones-litros-de-aire-al-vestirte-1",
+   "video": "te-pones-litros-de-aire-al-vestirte",
+   "q": "Si una prenda cubre 1.5 m² de tu cuerpo y deja medio centímetro de separación, ¿cuánto aire queda atrapado?",
+   "o": [
+    "0.75 litros",
+    "7.5 litros",
+    "75 litros",
+    "750 litros"
+   ],
+   "c": 1,
+   "e": "1.5 m² × 0.005 m = 0.0075 m³, y como 1 m³ son 1,000 litros, salen 7.5 litros."
+  },
+  {
+   "id": "te-pones-litros-de-aire-al-vestirte-2",
+   "video": "te-pones-litros-de-aire-al-vestirte",
+   "q": "¿Cuántos litros caben en 1 metro cúbico?",
+   "o": [
+    "10",
+    "100",
+    "1,000",
+    "10,000"
+   ],
+   "c": 2,
+   "e": "Un cubo de 1 m por lado tiene 1,000 litros: 10 × 10 × 10 decímetros cúbicos."
+  },
+  {
+   "id": "te-pones-litros-de-aire-al-vestirte-3",
+   "video": "te-pones-litros-de-aire-al-vestirte",
+   "q": "¿Por qué el aire atrapado en la ropa ayuda a mantener la temperatura del cuerpo?",
+   "o": [
+    "Porque es muy caliente",
+    "Porque conduce mal el calor",
+    "Porque tiene mucho oxígeno",
+    "Porque pesa poco"
+   ],
+   "c": 1,
+   "e": "Es un mal conductor del calor, así que funciona como aislante entre tu piel y el exterior."
+  },
+  {
+   "id": "te-pones-litros-de-aire-al-vestirte-4",
+   "video": "te-pones-litros-de-aire-al-vestirte",
+   "q": "¿Por qué los suéteres y las chamarras abrigan tan bien?",
+   "o": [
+    "Porque producen calor propio",
+    "Porque atrapan aire",
+    "Porque reflejan la luz del sol",
+    "Porque son impermeables"
+   ],
+   "c": 1,
+   "e": "La tela atrapa aire. En el fondo, te pones una pequeña capa de atmósfera encima."
+  },
+  {
+   "id": "la-gran-cinta-transportadora-oceanica-1",
+   "video": "la-gran-cinta-transportadora-oceanica",
+   "q": "¿Cómo se llama la enorme red de corrientes que conecta los océanos del planeta?",
+   "o": [
+    "El anillo de fuego",
+    "La gran cinta transportadora oceánica",
+    "La corriente de chorro",
+    "El cinturón de Kuiper"
+   ],
+   "c": 1,
+   "e": "Mueve agua por la superficie y por las profundidades de todos los océanos."
+  },
+  {
+   "id": "la-gran-cinta-transportadora-oceanica-2",
+   "video": "la-gran-cinta-transportadora-oceanica",
+   "q": "¿Por qué el agua se hunde en el Atlántico Norte?",
+   "o": [
+    "Porque es fría y salada, y eso la vuelve más densa",
+    "Porque es caliente y dulce",
+    "Porque la atrae la Luna",
+    "Porque hay volcanes submarinos"
+   ],
+   "c": 0,
+   "e": "El agua fría y salada pesa más y se hunde, y así arranca el viaje por las profundidades."
+  },
+  {
+   "id": "la-gran-cinta-transportadora-oceanica-3",
+   "video": "la-gran-cinta-transportadora-oceanica",
+   "q": "¿Cuánto puede tardar el recorrido idealizado de la cinta transportadora oceánica?",
+   "o": [
+    "Alrededor de 1 año",
+    "Alrededor de 10 años",
+    "Alrededor de 100 años",
+    "Alrededor de 1,000 años"
+   ],
+   "c": 3,
+   "e": "Unos mil años: el agua que hoy emerge pudo hundirse cuando los vikingos todavía navegaban."
+  },
+  {
+   "id": "la-gran-cinta-transportadora-oceanica-4",
+   "video": "la-gran-cinta-transportadora-oceanica",
+   "q": "Además de agua, ¿qué distribuye la cinta transportadora oceánica?",
+   "o": [
+    "Solo sal",
+    "Calor, oxígeno, nutrientes y carbono",
+    "Arena y rocas",
+    "Plástico y basura"
+   ],
+   "c": 1,
+   "e": "Por eso ayuda a regular el clima de la Tierra."
+  },
+  {
+   "id": "la-gran-cinta-transportadora-oceanica-5",
+   "video": "la-gran-cinta-transportadora-oceanica",
+   "q": "¿Qué parte del sistema muestra señales de debilitamiento?",
+   "o": [
+    "La circulación del Atlántico",
+    "Las mareas del Pacífico",
+    "Los ríos subterráneos",
+    "El hielo de la Luna"
+   ],
+   "c": 0,
+   "e": "Un cambio importante en la circulación del Atlántico podría alterar temperaturas y lluvias en distintas regiones."
+  },
+  {
+   "id": "por-que-se-mueve-la-ouija-1",
+   "video": "por-que-se-mueve-la-ouija",
+   "q": "¿Qué fisiólogo describió en 1852 el efecto ideomotor?",
+   "o": [
+    "Sigmund Freud",
+    "Iván Pávlov",
+    "William Benjamin Carpenter",
+    "Charles Darwin"
+   ],
+   "c": 2,
+   "e": "William Benjamin Carpenter lo describió en 1852."
+  },
+  {
+   "id": "por-que-se-mueve-la-ouija-2",
+   "video": "por-que-se-mueve-la-ouija",
+   "q": "¿Qué es el efecto ideomotor?",
+   "o": [
+    "Una fuerza magnética de la tabla",
+    "Pequeños movimientos musculares que hacemos sin darnos cuenta",
+    "Un tipo de hipnosis colectiva",
+    "La vibración de la mesa"
+   ],
+   "c": 1,
+   "e": "El cerebro puede provocar movimientos diminutos sin que seamos conscientes de ellos."
+  },
+  {
+   "id": "por-que-se-mueve-la-ouija-3",
+   "video": "por-que-se-mueve-la-ouija",
+   "q": "¿Por qué el puntero de la ouija se mueve cuando varias personas lo tocan?",
+   "o": [
+    "Porque hay corrientes de aire",
+    "Porque los pequeños movimientos inconscientes de todos se combinan",
+    "Porque el puntero tiene un imán",
+    "Porque la tabla está inclinada"
+   ],
+   "c": 1,
+   "e": "Cada quien jura que no empuja, pero sus micromovimientos inconscientes se suman y desplazan el puntero."
+  },
+  {
+   "id": "por-que-se-mueve-la-ouija-4",
+   "video": "por-que-se-mueve-la-ouija",
+   "q": "¿Qué descubrieron los investigadores en 2012 al usar una ouija?",
+   "o": [
+    "Que el puntero se mueve solo en la oscuridad",
+    "Que las personas respondían bien preguntas que creían no saber",
+    "Que nadie podía mover el puntero",
+    "Que funcionaba mejor con una sola persona"
+   ],
+   "c": 1,
+   "e": "Sugiere que el cerebro puede usar información de la que no somos plenamente conscientes."
+  },
+  {
+   "id": "la-fisica-puede-explicar-a-los-fantasmas-1",
+   "video": "la-fisica-puede-explicar-a-los-fantasmas",
+   "q": "Según la NASA, ¿aproximadamente qué porcentaje del universo es materia ordinaria?",
+   "o": [
+    "5%",
+    "25%",
+    "50%",
+    "95%"
+   ],
+   "c": 0,
+   "e": "Solo cerca del 5%. El resto es materia oscura y energía oscura, que no tienen nada que ver con fantasmas."
+  },
+  {
+   "id": "la-fisica-puede-explicar-a-los-fantasmas-2",
+   "video": "la-fisica-puede-explicar-a-los-fantasmas",
+   "q": "¿Cómo detectamos la materia oscura?",
+   "o": [
+    "Porque brilla en la oscuridad",
+    "Por su gravedad",
+    "Porque hace ruido",
+    "Con detectores de fantasmas"
+   ],
+   "c": 1,
+   "e": "Se reconoce por su efecto gravitacional; la energía oscura, por la expansión del universo."
+  },
+  {
+   "id": "la-fisica-puede-explicar-a-los-fantasmas-3",
+   "video": "la-fisica-puede-explicar-a-los-fantasmas",
+   "q": "En el experimento de Olaf Blanke (2014), ¿qué hacía el robot para provocar la sensación de una presencia?",
+   "o": [
+    "Soplaba aire frío en la nuca",
+    "Reproducía en la espalda los movimientos del participante con un pequeño retraso",
+    "Proyectaba sombras en la pared",
+    "Emitía sonidos muy graves"
+   ],
+   "c": 1,
+   "e": "Ese pequeño desfase hizo que algunos sintieran a otra persona detrás, aunque estaban solos."
+  },
+  {
+   "id": "la-fisica-puede-explicar-a-los-fantasmas-4",
+   "video": "la-fisica-puede-explicar-a-los-fantasmas",
+   "q": "En el experimento \"Haunt\", ¿qué efecto mostraron los infrasonidos y los campos electromagnéticos?",
+   "o": [
+    "Hicieron ver fantasmas a todos",
+    "Provocaron parálisis del sueño",
+    "No mostraron el efecto que se esperaba",
+    "Apagaron las luces"
+   ],
+   "c": 2,
+   "e": "Varios de los 79 voluntarios sintieron cosas extrañas, pero no por los infrasonidos ni por los campos electromagnéticos."
+  },
+  {
+   "id": "la-fisica-puede-explicar-a-los-fantasmas-5",
+   "video": "la-fisica-puede-explicar-a-los-fantasmas",
+   "q": "¿Qué dice realmente la física sobre la frase \"la energía nunca muere\"?",
+   "o": [
+    "Que la conciencia sigue viva después de la muerte",
+    "Que la energía se transforma, no que los recuerdos sobrevivan fuera del cuerpo",
+    "Que los fantasmas son energía pura",
+    "Que la energía desaparece con el tiempo"
+   ],
+   "c": 1,
+   "e": "La energía se conserva y se transforma, pero eso no significa que la conciencia viva fuera del cuerpo."
+  },
+  {
+   "id": "quiralidad-y-el-nobel-de-quimica-2026-1",
+   "video": "quiralidad-y-el-nobel-de-quimica-2026",
+   "q": "¿Cómo se llama la propiedad de las moléculas que tienen una versión \"derecha\" y otra \"izquierda\", como tus manos?",
+   "o": [
+    "Polaridad",
+    "Quiralidad",
+    "Simetría",
+    "Isotopía"
+   ],
+   "c": 1,
+   "e": "Son reflejo una de la otra, pero no se pueden superponer, como tus manos."
+  },
+  {
+   "id": "quiralidad-y-el-nobel-de-quimica-2026-2",
+   "video": "quiralidad-y-el-nobel-de-quimica-2026",
+   "q": "Una versión de la carvona huele a hierbabuena. ¿A qué huele su reflejo?",
+   "o": [
+    "A vainilla",
+    "A canela",
+    "A alcaravea",
+    "A limón"
+   ],
+   "c": 2,
+   "e": "Misma fórmula y distinta orientación: una huele a hierbabuena y la otra a alcaravea, una especia."
+  },
+  {
+   "id": "quiralidad-y-el-nobel-de-quimica-2026-3",
+   "video": "quiralidad-y-el-nobel-de-quimica-2026",
+   "q": "¿Qué misterio de la vida se relaciona con la quiralidad?",
+   "o": [
+    "Por qué el ADN es azul",
+    "Por qué la vida usa aminoácidos casi exclusivamente de una sola orientación",
+    "Por qué las células son redondas",
+    "Por qué existen los virus"
+   ],
+   "c": 1,
+   "e": "La química puede formar las dos versiones, pero la vida construye sus proteínas casi solo con una."
+  },
+  {
+   "id": "quiralidad-y-el-nobel-de-quimica-2026-4",
+   "video": "quiralidad-y-el-nobel-de-quimica-2026",
+   "q": "¿Quiénes ganaron el Premio Nobel de Química 2026?",
+   "o": [
+    "Henri Kagan y Kenso Soai",
+    "James Watson y Francis Crick",
+    "Marie Curie y Linus Pauling",
+    "August Kekulé y Dmitri Mendeléyev"
+   ],
+   "c": 0,
+   "e": "Por descubrir cómo pequeñas diferencias entre las dos versiones de una molécula pueden amplificarse."
+  },
+  {
+   "id": "quiralidad-y-el-nobel-de-quimica-2026-5",
+   "video": "quiralidad-y-el-nobel-de-quimica-2026",
+   "q": "¿Qué descubrió Kenso Soai?",
+   "o": [
+    "Que las moléculas cambian de lado con la luz",
+    "Que el producto de una reacción puede ayudar a fabricar más moléculas de su misma orientación",
+    "Que todas las moléculas son simétricas",
+    "Que los aminoácidos no tienen orientación"
+   ],
+   "c": 1,
+   "e": "Se llama autocatálisis: cada vuelta de la reacción refuerza la orientación que ya dominaba."
+  },
+  {
+   "id": "kekule-la-serpiente-y-el-benceno-1",
+   "video": "kekule-la-serpiente-y-el-benceno",
+   "q": "A mediados del siglo XIX, ¿qué no entendían los científicos sobre el benceno?",
+   "o": [
+    "De qué color era",
+    "Cómo estaban organizados sus átomos",
+    "Si era sólido o líquido",
+    "Quién lo había descubierto"
+   ],
+   "c": 1,
+   "e": "Sabían qué elementos lo formaban, pero no cómo se acomodaban sus átomos."
+  },
+  {
+   "id": "kekule-la-serpiente-y-el-benceno-2",
+   "video": "kekule-la-serpiente-y-el-benceno",
+   "q": "¿Qué propuso August Kekulé en 1865 sobre el benceno?",
+   "o": [
+    "Que sus átomos formaban una línea recta",
+    "Que sus seis átomos de carbono formaban un anillo",
+    "Que no tenía carbono",
+    "Que era un elemento nuevo"
+   ],
+   "c": 1,
+   "e": "Propuso que los seis carbonos formaban un anillo, una idea revolucionaria para la química."
+  },
+  {
+   "id": "kekule-la-serpiente-y-el-benceno-3",
+   "video": "kekule-la-serpiente-y-el-benceno",
+   "q": "Según contó Kekulé, ¿qué imagen le inspiró la estructura del benceno?",
+   "o": [
+    "Una rueda de carreta",
+    "Una serpiente mordiéndose la cola",
+    "Un anillo de bodas",
+    "Las llamas de la chimenea formando una estrella"
+   ],
+   "c": 1,
+   "e": "Dijo que, dormitando frente a una chimenea, imaginó átomos como serpientes y una se mordió la cola."
+  },
+  {
+   "id": "kekule-la-serpiente-y-el-benceno-4",
+   "video": "kekule-la-serpiente-y-el-benceno",
+   "q": "En el experimento de 2021 en Science Advances, ¿qué porcentaje de quienes entraron brevemente en la primera fase del sueño descubrió la solución oculta?",
+   "o": [
+    "31%",
+    "50%",
+    "83%",
+    "100%"
+   ],
+   "c": 2,
+   "e": "El 83%, frente a cerca del 31% de quienes se quedaron despiertos."
+  },
+  {
+   "id": "kekule-la-serpiente-y-el-benceno-5",
+   "video": "kekule-la-serpiente-y-el-benceno",
+   "q": "¿Por qué no podemos comprobar que Kekulé realmente tuvo aquel sueño?",
+   "o": [
+    "Porque nunca lo contó",
+    "Porque lo contó unos 25 años después de su descubrimiento",
+    "Porque lo inventó su alumno",
+    "Porque los sueños no existen"
+   ],
+   "c": 1,
+   "e": "Lo relató décadas después. Las ideas pueden llegar de cualquier lado, pero la ciencia es la que demuestra si son correctas."
+  },
+  {
+   "id": "la-calabaza-de-halloween-era-un-nabo-1",
+   "video": "la-calabaza-de-halloween-era-un-nabo",
+   "q": "Antes de usar calabazas, ¿qué vaciaban y tallaban en Irlanda durante Halloween?",
+   "o": [
+    "Papas",
+    "Manzanas",
+    "Nabos",
+    "Sandías"
+   ],
+   "c": 2,
+   "e": "Vaciaban nabos, les tallaban caras terroríficas y les ponían una luz dentro."
+  },
+  {
+   "id": "la-calabaza-de-halloween-era-un-nabo-2",
+   "video": "la-calabaza-de-halloween-era-un-nabo",
+   "q": "¿Cómo se llama el personaje de la leyenda irlandesa del que viene la Jack-o'-lantern?",
+   "o": [
+    "Jack el Destripador",
+    "Stingy Jack",
+    "Jack Frost",
+    "Jack Skellington"
+   ],
+   "c": 1,
+   "e": "Stingy Jack, quien según la leyenda engañó al Diablo."
+  },
+  {
+   "id": "la-calabaza-de-halloween-era-un-nabo-3",
+   "video": "la-calabaza-de-halloween-era-un-nabo",
+   "q": "Según la leyenda, ¿por qué Stingy Jack quedó condenado a vagar por la oscuridad?",
+   "o": [
+    "Porque perdió una apuesta con un fantasma",
+    "Porque no pudo entrar ni al cielo ni al infierno",
+    "Porque se robó una calabaza",
+    "Porque una bruja lo hechizó"
+   ],
+   "c": 1,
+   "e": "Al morir no pudo entrar a ninguno de los dos lugares y quedó vagando con una brasa dentro de un nabo."
+  },
+  {
+   "id": "la-calabaza-de-halloween-era-un-nabo-4",
+   "video": "la-calabaza-de-halloween-era-un-nabo",
+   "q": "¿Dónde empezó la calabaza a reemplazar al nabo?",
+   "o": [
+    "En Irlanda",
+    "En Escocia",
+    "En Norteamérica",
+    "En México"
+   ],
+   "c": 2,
+   "e": "Fue en Norteamérica, cuando llegaron los inmigrantes irlandeses y encontraron calabazas."
+  },
+  {
+   "id": "la-calabaza-de-halloween-era-un-nabo-5",
+   "video": "la-calabaza-de-halloween-era-un-nabo",
+   "q": "¿Por qué la calabaza terminó reemplazando al nabo?",
+   "o": [
+    "Porque era más barata en Europa",
+    "Porque era enorme, abundante y más fácil de vaciar",
+    "Porque el nabo estaba prohibido",
+    "Porque brillaba en la oscuridad"
+   ],
+   "c": 1,
+   "e": "En Norteamérica era abundante, mucho más grande y más fácil de tallar."
+  },
+  {
+   "id": "a-la-humanidad-le-quedan-solo-50-anos-1",
+   "video": "a-la-humanidad-le-quedan-solo-50-anos",
+   "q": "¿En qué año ganó David Gross el Premio Nobel de Física?",
+   "o": [
+    "1994",
+    "2004",
+    "2014",
+    "2024"
+   ],
+   "c": 1,
+   "e": "Lo ganó en 2004. Él estima en 2% por año la probabilidad de una guerra nuclear."
+  },
+  {
+   "id": "a-la-humanidad-le-quedan-solo-50-anos-2",
+   "video": "a-la-humanidad-le-quedan-solo-50-anos",
+   "q": "Si el riesgo de guerra nuclear es de 2% por año, ¿qué probabilidad hay de que NO ocurra en un año?",
+   "o": [
+    "2%",
+    "50%",
+    "98%",
+    "100%"
+   ],
+   "c": 2,
+   "e": "100% − 2% = 98%, es decir, 0.98."
+  },
+  {
+   "id": "a-la-humanidad-le-quedan-solo-50-anos-3",
+   "video": "a-la-humanidad-le-quedan-solo-50-anos",
+   "q": "¿Cómo se calcula la probabilidad de que NO haya guerra nuclear en 50 años?",
+   "o": [
+    "0.98 × 50",
+    "0.98 elevado a la 50",
+    "0.02 × 50",
+    "0.98 + 50"
+   ],
+   "c": 1,
+   "e": "Se multiplica 0.98 por sí mismo 50 veces. Ojo: 0.02 × 50 daría 100%, y eso es un error común."
+  },
+  {
+   "id": "a-la-humanidad-le-quedan-solo-50-anos-4",
+   "video": "a-la-humanidad-le-quedan-solo-50-anos",
+   "q": "Con un riesgo de 2% anual, ¿cuál es la probabilidad de al menos una guerra nuclear en 50 años?",
+   "o": [
+    "2%",
+    "36%",
+    "64%",
+    "100%"
+   ],
+   "c": 2,
+   "e": "0.98⁵⁰ ≈ 36% de que no ocurra; 100% − 36% = 64% de que ocurra al menos una vez."
+  },
+  {
+   "id": "a-la-humanidad-le-quedan-solo-50-anos-5",
+   "video": "a-la-humanidad-le-quedan-solo-50-anos",
+   "q": "Con ese mismo cálculo, ¿aproximadamente a partir de cuántos años el riesgo acumulado supera el 50%?",
+   "o": [
+    "10 años",
+    "25 años",
+    "35 años",
+    "50 años"
+   ],
+   "c": 2,
+   "e": "Hacia los 35 años, 1 − 0.98³⁵ ≈ 51%. De ahí salen los 35 años que menciona Gross."
+  },
+  {
+   "id": "serie-covid-1-3-como-comenzo-la-pandemia-1",
+   "video": "serie-covid-1-3-como-comenzo-la-pandemia",
+   "q": "¿En qué ciudad se detectaron, a finales de 2019, los primeros casos de una neumonía desconocida que resultó ser COVID-19?",
+   "o": [
+    "Pekín",
+    "Wuhan",
+    "Hong Kong",
+    "Shanghái"
+   ],
+   "c": 1,
+   "e": "Fue en Wuhan, China, a finales de 2019."
+  },
+  {
+   "id": "serie-covid-1-3-como-comenzo-la-pandemia-2",
+   "video": "serie-covid-1-3-como-comenzo-la-pandemia",
+   "q": "Según la OMS, ¿aproximadamente cuántas muertes en exceso hubo por la pandemia solo entre 2020 y 2021?",
+   "o": [
+    "1.5 millones",
+    "5 millones",
+    "14.9 millones",
+    "50 millones"
+   ],
+   "c": 2,
+   "e": "Unos 14.9 millones de muertes en exceso, relacionadas directa o indirectamente con la pandemia."
+  },
+  {
+   "id": "serie-covid-1-3-como-comenzo-la-pandemia-3",
+   "video": "serie-covid-1-3-como-comenzo-la-pandemia",
+   "q": "Según la evaluación de 2025 del grupo de científicos de la OMS, ¿a qué apunta principalmente la evidencia sobre el origen del virus?",
+   "o": [
+    "A un accidente de laboratorio comprobado",
+    "A que pasó de animales a humanos",
+    "A una mutación del virus de la gripe",
+    "A que llegó en alimentos congelados"
+   ],
+   "c": 1,
+   "e": "Apunta a un salto de animales a humanos, aunque no se sabe qué animal ni cómo fue. El accidente de laboratorio no se ha demostrado, pero tampoco se ha descartado del todo."
+  },
+  {
+   "id": "serie-covid-1-3-como-comenzo-la-pandemia-4",
+   "video": "serie-covid-1-3-como-comenzo-la-pandemia",
+   "q": "¿Cuál resultó ser una de las principales vías de transmisión del COVID-19?",
+   "o": [
+    "Las bolsas del súper",
+    "El aire compartido en lugares cerrados y mal ventilados",
+    "El agua de la llave",
+    "Las picaduras de mosquito"
+   ],
+   "c": 1,
+   "e": "El virus viajaba en pequeñas partículas suspendidas en el aire. Por eso la ventilación y la protección respiratoria fueron tan importantes."
+  },
+  {
+   "id": "serie-covid-1-3-como-comenzo-la-pandemia-5",
+   "video": "serie-covid-1-3-como-comenzo-la-pandemia",
+   "q": "Según el video, ¿en qué consiste la ciencia?",
+   "o": [
+    "En tener siempre la razón",
+    "En no cambiar nunca de opinión",
+    "En corregir nuestras explicaciones cuando aparece nueva evidencia",
+    "En confiar solo en los expertos"
+   ],
+   "c": 2,
+   "e": "Al principio limpiábamos de más las superficies y le prestábamos poca atención al aire; la evidencia nos hizo corregir."
+  },
+  {
+   "id": "serie-covid-2-3-las-vacunas-funcionaron-1",
+   "video": "serie-covid-2-3-las-vacunas-funcionaron",
+   "q": "Según el estudio de JAMA Health Forum (2025), ¿cuántas muertes evitaron aproximadamente las vacunas contra el COVID entre 2020 y 2024?",
+   "o": [
+    "250 mil",
+    "2.5 millones",
+    "25 millones",
+    "250 millones"
+   ],
+   "c": 1,
+   "e": "Unos 2.5 millones de muertes y cerca de 14.8 millones de años de vida. Son estimaciones hechas con modelos, no muertes contadas una por una."
+  },
+  {
+   "id": "serie-covid-2-3-las-vacunas-funcionaron-2",
+   "video": "serie-covid-2-3-las-vacunas-funcionaron",
+   "q": "¿Qué grupo concentró el 90% de las muertes evitadas por las vacunas?",
+   "o": [
+    "Niños menores de 12 años",
+    "Adolescentes",
+    "Adultos de 18 a 30 años",
+    "Personas de 60 años o más"
+   ],
+   "c": 3,
+   "e": "El beneficio no fue igual para todos: fue mucho mayor en las personas mayores, que tenían más riesgo de morir."
+  },
+  {
+   "id": "serie-covid-2-3-las-vacunas-funcionaron-3",
+   "video": "serie-covid-2-3-las-vacunas-funcionaron",
+   "q": "¿Por qué muchas personas vacunadas terminaron contagiándose?",
+   "o": [
+    "Porque la protección contra el contagio bajó con el tiempo y las nuevas variantes",
+    "Porque las vacunas no generaban ninguna defensa",
+    "Porque se vacunaron demasiadas veces",
+    "Porque el virus desapareció y volvió"
+   ],
+   "c": 0,
+   "e": "Prevenir el contagio y evitar que la infección te mate son cosas distintas. La protección contra enfermedad grave se sostuvo mejor."
+  },
+  {
+   "id": "serie-covid-2-3-las-vacunas-funcionaron-4",
+   "video": "serie-covid-2-3-las-vacunas-funcionaron",
+   "q": "¿Qué es la miocarditis?",
+   "o": [
+    "Una alergia en la piel",
+    "La inflamación del músculo cardíaco",
+    "Un coágulo en el cerebro",
+    "Una infección del pulmón"
+   ],
+   "c": 1,
+   "e": "Es un efecto adverso poco frecuente, asociado principalmente con las vacunas de ARN mensajero."
+  },
+  {
+   "id": "serie-covid-2-3-las-vacunas-funcionaron-5",
+   "video": "serie-covid-2-3-las-vacunas-funcionaron",
+   "q": "Según la evidencia científica, ¿las vacunas contra el COVID provocan infertilidad o modifican el ADN?",
+   "o": [
+    "Sí, las dos cosas",
+    "Solo modifican el ADN",
+    "Solo provocan infertilidad",
+    "No se ha encontrado evidencia de ninguna de las dos"
+   ],
+   "c": 3,
+   "e": "Los riesgos reales identificados son poco frecuentes, como la miocarditis o ciertos problemas de coagulación; infertilidad y cambios en el ADN no."
+  },
+  {
+   "id": "serie-covid-3-3-covid-prolongado-1",
+   "video": "serie-covid-3-3-covid-prolongado",
+   "q": "¿Cómo se le llama a seguir con síntomas meses después de haber superado la infección por COVID-19?",
+   "o": [
+    "Reinfección",
+    "COVID prolongado",
+    "Inmunidad cruzada",
+    "Síndrome respiratorio agudo"
+   ],
+   "c": 1,
+   "e": "Cansancio extremo, problemas de memoria y de concentración o alteraciones cardíacas que siguen tras la infección."
+  },
+  {
+   "id": "serie-covid-3-3-covid-prolongado-2",
+   "video": "serie-covid-3-3-covid-prolongado",
+   "q": "Según estimaciones de la OMS, ¿cuántas de cada 100 personas infectadas llegaron a desarrollar COVID prolongado?",
+   "o": [
+    "Alrededor de 1",
+    "Alrededor de 6",
+    "Alrededor de 25",
+    "Alrededor de 50"
+   ],
+   "c": 1,
+   "e": "Cerca de 6 de cada 100, sobre todo con datos de los primeros años; el riesgo parece haber disminuido."
+  },
+  {
+   "id": "serie-covid-3-3-covid-prolongado-3",
+   "video": "serie-covid-3-3-covid-prolongado",
+   "q": "¿Con qué enfermedad se relaciona el virus de Epstein-Barr?",
+   "o": [
+    "Sarampión",
+    "Varicela",
+    "Mononucleosis",
+    "Influenza"
+   ],
+   "c": 2,
+   "e": "Es el virus relacionado con la mononucleosis, y puede quedarse latente durante años."
+  },
+  {
+   "id": "serie-covid-3-3-covid-prolongado-4",
+   "video": "serie-covid-3-3-covid-prolongado",
+   "q": "¿Qué significa que un virus esté \"latente\" en el organismo?",
+   "o": [
+    "Que ya fue eliminado",
+    "Que está presente pero normalmente bajo control",
+    "Que contagia más que nunca",
+    "Que solo vive fuera del cuerpo"
+   ],
+   "c": 1,
+   "e": "Sigue en el cuerpo, pero el sistema inmunitario lo mantiene controlado. Durante el COVID puede reactivarse."
+  },
+  {
+   "id": "serie-covid-3-3-covid-prolongado-5",
+   "video": "serie-covid-3-3-covid-prolongado",
+   "q": "¿Qué demuestra el estudio sobre la reactivación de otros virus durante el COVID?",
+   "o": [
+    "Que el Epstein-Barr causa el COVID prolongado",
+    "Que ya existe una cura para todos",
+    "Que hay asociaciones, pero no prueba que esos virus lo causen",
+    "Que solo afecta a personas no vacunadas"
+   ],
+   "c": 2,
+   "e": "Encontró asociaciones con la gravedad y con síntomas prolongados, pero asociación no es causa. Se investigan otras posibilidades."
+  }
+ ],
+ "generales": [
+  {
+   "id": "general-1",
+   "q": "¿Cuál es el planeta más grande del Sistema Solar?",
+   "o": [
+    "Saturno",
+    "Júpiter",
+    "Neptuno",
+    "Tierra"
+   ],
+   "c": 1,
+   "e": "Júpiter tiene más del doble de masa que todos los demás planetas juntos."
+  },
+  {
+   "id": "general-2",
+   "q": "¿Qué gas absorben las plantas para hacer la fotosíntesis?",
+   "o": [
+    "Oxígeno",
+    "Nitrógeno",
+    "Dióxido de carbono",
+    "Helio"
+   ],
+   "c": 2,
+   "e": "Toman CO₂ y, con luz y agua, producen glucosa y liberan oxígeno."
+  },
+  {
+   "id": "general-3",
+   "q": "¿Cuántos huesos tiene un adulto humano, aproximadamente?",
+   "o": [
+    "106",
+    "206",
+    "306",
+    "156"
+   ],
+   "c": 1,
+   "e": "Un adulto tiene unos 206; un bebé nace con alrededor de 300 que luego se fusionan."
+  },
+  {
+   "id": "general-4",
+   "q": "¿Qué partícula del átomo tiene carga negativa?",
+   "o": [
+    "Protón",
+    "Neutrón",
+    "Electrón",
+    "Fotón"
+   ],
+   "c": 2,
+   "e": "El electrón tiene carga negativa; el protón positiva y el neutrón ninguna."
+  },
+  {
+   "id": "general-5",
+   "q": "¿Cuánto tarda la luz del Sol en llegar a la Tierra?",
+   "o": [
+    "8 segundos",
+    "Unos 8 minutos",
+    "8 horas",
+    "1 día"
+   ],
+   "c": 1,
+   "e": "Viaja unos 150 millones de km a 300,000 km/s: unos 8 minutos y 20 segundos."
+  },
+  {
+   "id": "general-6",
+   "q": "¿Cuál es el símbolo químico del oro?",
+   "o": [
+    "Or",
+    "Go",
+    "Au",
+    "Ag"
+   ],
+   "c": 2,
+   "e": "Au viene del latín aurum. Ag es la plata (argentum)."
+  },
+  {
+   "id": "general-7",
+   "q": "¿A qué temperatura hierve el agua a nivel del mar?",
+   "o": [
+    "90 °C",
+    "100 °C",
+    "110 °C",
+    "80 °C"
+   ],
+   "c": 1,
+   "e": "A nivel del mar hierve a 100 °C. En la CDMX, por la altitud, hierve cerca de 92-93 °C."
+  },
+  {
+   "id": "general-8",
+   "q": "¿Qué órgano del cuerpo humano produce la insulina?",
+   "o": [
+    "Hígado",
+    "Páncreas",
+    "Riñón",
+    "Estómago"
+   ],
+   "c": 1,
+   "e": "La producen las células beta de los islotes del páncreas."
+  },
+  {
+   "id": "general-9",
+   "q": "¿Cuál es el planeta más cercano al Sol?",
+   "o": [
+    "Venus",
+    "Marte",
+    "Mercurio",
+    "Tierra"
+   ],
+   "c": 2,
+   "e": "Mercurio, aunque Venus es el más caliente por su efecto invernadero."
+  },
+  {
+   "id": "general-10",
+   "q": "¿Qué tipo de animal es la ballena?",
+   "o": [
+    "Pez",
+    "Mamífero",
+    "Reptil",
+    "Anfibio"
+   ],
+   "c": 1,
+   "e": "Es un mamífero: respira aire con pulmones y amamanta a sus crías."
+  },
+  {
+   "id": "general-11",
+   "q": "¿Qué científico propuso la teoría de la relatividad?",
+   "o": [
+    "Newton",
+    "Einstein",
+    "Galileo",
+    "Tesla"
+   ],
+   "c": 1,
+   "e": "Albert Einstein: relatividad especial (1905) y general (1915)."
+  },
+  {
+   "id": "general-12",
+   "q": "¿Cuál es el elemento más abundante en el universo?",
+   "o": [
+    "Oxígeno",
+    "Carbono",
+    "Hidrógeno",
+    "Helio"
+   ],
+   "c": 2,
+   "e": "El hidrógeno forma cerca del 74% de la materia normal del universo."
+  },
+  {
+   "id": "general-13",
+   "q": "¿Qué mide la escala de Richter?",
+   "o": [
+    "Viento",
+    "Magnitud de sismos",
+    "Temperatura",
+    "Acidez"
+   ],
+   "c": 1,
+   "e": "Mide la magnitud de un sismo; hoy se usa más la escala de magnitud de momento."
+  },
+  {
+   "id": "general-14",
+   "q": "¿Qué molécula guarda la información genética?",
+   "o": [
+    "ATP",
+    "ADN",
+    "Glucosa",
+    "Colesterol"
+   ],
+   "c": 1,
+   "e": "El ADN (ácido desoxirribonucleico) tiene forma de doble hélice."
+  },
+  {
+   "id": "general-15",
+   "q": "¿Cuál es el pH del agua pura a 25 °C?",
+   "o": [
+    "0",
+    "7",
+    "10",
+    "14"
+   ],
+   "c": 1,
+   "e": "Es neutra: pH 7. Menos de 7 es ácido y más de 7 es básico."
+  },
+  {
+   "id": "general-16",
+   "q": "¿Por qué el cielo se ve azul?",
+   "o": [
+    "Refleja el mar",
+    "La luz azul se dispersa más",
+    "Por el ozono",
+    "Por las nubes"
+   ],
+   "c": 1,
+   "e": "Dispersión de Rayleigh: el aire dispersa mucho más la luz de longitud de onda corta (azul)."
+  },
+  {
+   "id": "general-17",
+   "q": "¿Cuántos corazones tiene un pulpo?",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "8"
+   ],
+   "c": 2,
+   "e": "Tres: dos bombean sangre a las branquias y uno al resto del cuerpo."
+  },
+  {
+   "id": "general-18",
+   "q": "¿Qué fuerza nos mantiene pegados a la Tierra?",
+   "o": [
+    "Magnetismo",
+    "Gravedad",
+    "Fricción",
+    "Electricidad"
+   ],
+   "c": 1,
+   "e": "La gravedad: toda masa atrae a otra masa."
+  },
+  {
+   "id": "general-19",
+   "q": "¿Cuál es el hueso más largo del cuerpo humano?",
+   "o": [
+    "Húmero",
+    "Tibia",
+    "Fémur",
+    "Columna"
+   ],
+   "c": 2,
+   "e": "El fémur, en el muslo."
+  },
+  {
+   "id": "general-20",
+   "q": "¿Qué estado de la materia forma las estrellas?",
+   "o": [
+    "Sólido",
+    "Líquido",
+    "Gas frío",
+    "Plasma"
+   ],
+   "c": 3,
+   "e": "Plasma: gas tan caliente que sus átomos pierden electrones."
+  }
+ ]
+}

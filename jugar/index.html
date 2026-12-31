@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#071827">
+<title>Reto MDP</title>
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+:root{
+  --bg1:#071827; --bg2:#0d2a45; --azul:#1d8fd6; --azul2:#0f6aa8; --amar:#ffd23f;
+  --verde:#2ecc71; --rojo:#ff5a5f; --txt:#eaf4fc; --mute:#8fb3cf; --card:#12324f;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{font-family:Inter,system-ui,sans-serif;color:var(--txt);
+  background:radial-gradient(120% 80% at 50% 0%,var(--bg2),var(--bg1));
+  display:flex;justify-content:center;user-select:none;-webkit-user-select:none}
+#app{width:100%;max-width:440px;min-height:100%;padding:calc(16px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));display:flex;flex-direction:column}
+body.nativo #app{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+body.nativo .ad{display:none}
+.links{display:flex;justify-content:center;gap:18px;font-size:13px}
+.links a{color:var(--mute)}
+.screen{display:none;flex-direction:column;flex:1;gap:14px}
+.screen.on{display:flex}
+h1,h2,.big{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.5px;margin:0}
+h1{font-size:44px;font-style:italic;color:#fff;text-shadow:3px 3px 0 var(--azul2)}
+h2{font-size:26px;font-style:italic}
+.mute{color:var(--mute);font-size:14px}
+.center{text-align:center;align-items:center}
+.logo{width:120px;height:auto;filter:drop-shadow(0 6px 18px rgba(29,143,214,.45))}
+.btn{border:0;border-radius:14px;padding:15px 18px;font:800 17px Inter,sans-serif;color:#fff;
+  background:var(--azul);box-shadow:0 5px 0 var(--azul2);cursor:pointer;width:100%;transition:transform .06s}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--azul2)}
+.btn.sec{background:#1b4466;box-shadow:0 5px 0 #0f2c45}
+.btn.amar{background:var(--amar);color:#1a1a1a;box-shadow:0 5px 0 #c9a21c}
+.btn.verde{background:var(--verde);box-shadow:0 5px 0 #1f9353}
+.btn:disabled{opacity:.4;pointer-events:none}
+.row{display:flex;gap:10px}
+.row>*{flex:1}
+.card{background:var(--card);border-radius:16px;padding:14px;border:1px solid #1d4a70}
+.stats{display:flex;justify-content:space-around;text-align:center}
+.stats b{display:block;font:400 28px Anton,sans-serif;color:var(--amar)}
+.badge{display:inline-block;background:var(--amar);color:#111;font-weight:800;font-size:12px;padding:4px 10px;border-radius:99px}
+.ad{border:2px dashed #2c5c85;border-radius:12px;padding:10px;text-align:center;color:var(--mute);font-size:12px;margin-top:auto}
+/* juego */
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ronda{font:400 18px Anton,sans-serif;font-style:italic;color:var(--mute)}
+.pts{font:400 22px Anton,sans-serif;color:var(--amar)}
+.timerwrap{position:relative;width:86px;height:86px;margin:0 auto}
+.timerwrap svg{transform:rotate(-90deg)}
+.timerwrap .t{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:400 32px Anton,sans-serif}
+.timerwrap.low .t{color:var(--rojo)}
+.tiles{display:grid;grid-template-columns:repeat(9,1fr);gap:5px}
+.tile{aspect-ratio:1/1.15;background:#fff;color:var(--azul2);border-radius:9px;display:flex;align-items:center;justify-content:center;
+  font:400 26px Anton,sans-serif;text-transform:uppercase;box-shadow:0 4px 0 #9cc6e6;cursor:pointer}
+.tile.used{opacity:.22;pointer-events:none}
+.tile.empty{background:#173b5c;box-shadow:none}
+.word{min-height:58px;display:flex;justify-content:center;gap:4px;flex-wrap:wrap;align-items:center;
+  background:#0a2236;border-radius:12px;padding:8px;font:400 34px Anton,sans-serif;letter-spacing:4px;text-transform:uppercase}
+.word .ph{font:600 14px Inter;letter-spacing:0;color:var(--mute);text-transform:none}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.num{background:#fff;color:var(--azul2);border-radius:12px;padding:12px 4px;text-align:center;font:400 28px Anton,sans-serif;box-shadow:0 4px 0 #9cc6e6;cursor:pointer}
+.num.sel{background:var(--amar);color:#111;box-shadow:0 4px 0 #c9a21c}
+.num.nuevo{animation:pop .25s}
+@keyframes pop{0%{transform:scale(.6)}100%{transform:scale(1)}}
+.ops{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.op{background:#1b4466;border-radius:12px;padding:10px;text-align:center;font:800 26px Inter;cursor:pointer;box-shadow:0 4px 0 #0f2c45}
+.op.sel{background:var(--azul);box-shadow:0 4px 0 var(--azul2)}
+.target{text-align:center}
+.target .big{font-size:64px;color:var(--amar);line-height:1}
+.hist{font-size:13px;color:var(--mute);min-height:18px;text-align:center}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{background:#1b4466;border-radius:14px;padding:14px;font-weight:600;font-size:16px;cursor:pointer;box-shadow:0 4px 0 #0f2c45;text-align:left}
+.opt.ok{background:var(--verde);box-shadow:0 4px 0 #1f9353}
+.opt.bad{background:var(--rojo);box-shadow:0 4px 0 #b63a3e}
+.q{font-size:19px;font-weight:800;line-height:1.35}
+.res{font-size:15px;line-height:1.5}
+.res b{color:var(--amar)}
+.lista{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{background:#0a2236;border-radius:8px;padding:4px 8px;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:1px}
+.toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(120px);background:#fff;color:#111;font-weight:800;
+  padding:12px 18px;border-radius:12px;transition:transform .25s;z-index:50;max-width:90%;text-align:center}
+.toast.on{transform:translateX(-50%) translateY(0)}
+.overlay{position:fixed;inset:0;background:rgba(3,10,18,.92);display:none;align-items:center;justify-content:center;z-index:40;padding:24px}
+.overlay.on{display:flex}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:6px 10px;align-items:center;text-align:center;width:100%}
+.vs .nom{font-weight:700;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vs .tot{font-family:Anton,Impact,sans-serif;font-size:40px;color:var(--amar);line-height:1}
+.vs .gana{color:#4ade80}
+.vs .lab{color:#8fb3cf;font-size:13px}
+.inp{width:100%;font-size:20px;padding:14px;border-radius:14px;border:2px solid #173b5c;background:#0a2236;color:#fff;text-align:center}
+.overlay .card{max-width:380px;width:100%;text-align:center}
+.share{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;background:#0a2236;border-radius:12px;padding:12px;text-align:left}
+.help p{margin:6px 0;font-size:15px;line-height:1.45}
+a{color:var(--amar)}
+.loading{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:var(--bg1);z-index:60}
+</style>
+</head>
+<body>
+<div class="loading" id="loading"><img src="logo.png" class="logo" alt="MDP"><div class="mute">Cargando diccionario…</div></div>
+<div id="app">
+
+  <!-- INICIO -->
+  <section class="screen on center" id="s-home">
+    <img src="logo.png" class="logo" alt="MDP" style="margin-top:12px">
+    <h1>RETO MDP</h1>
+    <div class="mute" style="margin-top:-8px">Letras · Números · Ciencia</div>
+    <div id="miercoles" style="display:none"><span class="badge">⚡ HOY ES MIÉRCOLES: PUNTOS DOBLES</span></div>
+    <div class="card stats" style="width:100%">
+      <div><b id="st-racha">0</b><span class="mute">Racha</span></div>
+      <div><b id="st-mejor">0</b><span class="mute">Mejor</span></div>
+      <div><b id="st-jug">0</b><span class="mute">Partidas</span></div>
+    </div>
+    <button class="btn amar" id="b-diario">🗓️ Reto del día <span id="dia-n"></span></button>
+    <button class="btn" id="b-retar">⚔️ Reta a un amigo</button>
+    <button class="btn" id="b-libre">🎮 Partida libre</button>
+    <button class="btn sec" id="b-ayuda">❓ Cómo se juega</button>
+    <div class="ad" style="width:100%">Espacio para banner / patrocinador<br><b>“El reto de hoy, presentado por…”</b></div>
+    <div class="links"><a href="#" id="l-canal" target="_blank" rel="noopener">▶️ Canal MDP</a><a href="#" id="l-priv" target="_blank" rel="noopener">Privacidad</a><a href="#" id="l-opc" style="display:none">Opciones de anuncios</a></div>
+  </section>
+
+  <!-- AYUDA -->
+  <section class="screen help" id="s-ayuda">
+    <h2>Cómo se juega</h2>
+    <div class="card">
+      <p><b>3 rondas:</b> Letras 🔤, Números 🔢 y la Pregunta MDP 🧪.</p>
+      <p><b>⏱️ Reloj MDP:</b> tienes <b>60 s</b> por ronda (30 s en la pregunta). Cada <b>5 s que te sobren</b> al terminar suman <b>+1 punto</b> de bono de velocidad.</p>
+      <p><b>🔤 Letras:</b> forma la palabra más larga con las 9 letras. Cada letra vale 1 punto; una palabra de 9 letras vale 18. Si es una palabra de ciencia (átomo, fotón, enzima…) ganas <b>+3</b>.</p>
+      <p><b>🔢 Números:</b> combina los números con + − × ÷ para acercarte al objetivo. Cada número se usa una vez. Exacto = 10, a 5 o menos = 7, a 10 o menos = 5.</p>
+      <p><b>🧪 Pregunta MDP:</b> una pregunta de ciencia del canal. Correcta = 10.</p>
+      <p><b>🎁 Comodín +15 s:</b> una vez por partida, a cambio de ver un anuncio.</p>
+      <p><b>⚡ Miércoles:</b> el reto del día vale doble.</p>
+    </div>
+    <button class="btn" data-go="s-home">Entendido</button>
+  </section>
+
+  <!-- JUEGO -->
+  <section class="screen" id="s-juego">
+    <div class="top">
+      <div class="ronda" id="g-ronda">RONDA 1/3</div>
+      <div class="pts" id="g-pts">0 pts</div>
+    </div>
+    <div class="timerwrap" id="g-timer">
+      <svg width="86" height="86"><circle cx="43" cy="43" r="38" stroke="#173b5c" stroke-width="8" fill="none"/>
+        <circle id="g-arc" cx="43" cy="43" r="38" stroke="#ffd23f" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="238.76" stroke-dashoffset="0"/></svg>
+      <div class="t" id="g-t">60</div>
+    </div>
+    <div id="g-body" style="display:flex;flex-direction:column;gap:14px"></div>
+  </section>
+
+  <!-- RESULTADO RONDA -->
+  <section class="screen" id="s-ronda">
+    <h2 id="r-tit">Ronda</h2>
+    <div class="card res" id="r-body"></div>
+    <button class="btn" id="r-next">Siguiente ▶</button>
+  </section>
+
+  <!-- FINAL -->
+  <section class="screen center" id="s-final">
+    <img src="logo.png" class="logo" alt="MDP" style="width:90px">
+    <h2>¡Reto terminado!</h2>
+    <div class="big" style="font-size:72px;color:var(--amar);line-height:1" id="f-pts">0</div>
+    <div class="mute">puntos</div>
+    <div class="card" id="f-reto" style="width:100%;display:none"></div>
+    <div class="share" id="f-share" style="width:100%"></div>
+    <button class="btn amar" id="f-copiar">📤 Compartir resultado</button>
+    <a class="btn sec" id="f-video" href="#" target="_blank" rel="noopener" style="text-decoration:none;display:block">▶️ Ver el video de esta semana</a>
+    <div class="mute" id="f-next"></div>
+    <button class="btn" data-go="s-home">Inicio</button>
+  </section>
+</div>
+
+<!-- APODO -->
+<div class="overlay" id="apodo-ov"><div class="card" style="display:flex;flex-direction:column;gap:14px">
+  <h2 style="margin:0">¿Cómo te llamas?</h2>
+  <div class="mute">Tu apodo aparece en los retos que mandas. Se guarda solo en tu teléfono.</div>
+  <input class="inp" id="apodo-in" maxlength="15" autocomplete="nickname" placeholder="Tu apodo">
+  <button class="btn amar" id="apodo-ok">Listo</button>
+  <button class="btn sec" id="apodo-no">Cancelar</button>
+</div></div>
+<!-- RETO RECIBIDO -->
+<div class="overlay" id="reto-ov"><div class="card" style="display:flex;flex-direction:column;gap:14px">
+  <div style="font-size:48px">⚔️</div>
+  <h2 style="margin:0" id="reto-tit">¡Te retaron!</h2>
+  <div id="reto-txt"></div>
+  <button class="btn amar" id="reto-si">Aceptar reto</button>
+  <a class="btn sec" id="reto-app" href="#" style="display:none;text-decoration:none">📱 Abrir en la app</a>
+  <button class="btn sec" id="reto-no">Ahora no</button>
+</div></div>
+<div class="overlay" id="ad-ov"><div class="card">
+  <div class="mute">MIENTRAS TANTO…</div>
+  <h2 style="margin:14px 0">🧪 ¿Ya te suscribiste a Miércoles de Preguntas?</h2>
+  <div class="mute">Ciencia nueva cada miércoles en YouTube. En unos segundos recibes +15 s.</div>
+  <div class="big" style="font-size:48px;color:var(--amar);margin-top:10px" id="ad-t">3</div>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script src="vendor/capacitor.js"></script>
+<script src="config.js"></script>
+<script src="native.js"></script>
+<script>
+/* ================= CONFIG ================= */
+const CFG = window.MDP_CONFIG || {};
+let CANAL_URL = CFG.canalUrl || "https://www.youtube.com/@Miercolesdepreguntas";
+const T_RONDA = 60, T_PREGUNTA = 30, BONO_CADA = 5, COMODIN_S = 15;
+// Día #1 del reto. Se puede cambiar sin publicar actualización con "inicioReto" en preguntas.json (AAAA-MM-DD)
+let EPOCA = fechaLocal(CFG.inicioReto || "2026-12-30");
+function fechaLocal(t){const [a,m,d]=String(t).split("-").map(Number);return new Date(a,(m||1)-1,d||1)}
+
+const CIENCIA = new Set(("atomo atomos celula celulas energia fuerza masa onda ondas luz foton fotones proton protones neutron electron gen genes adn arn virus "+
+ "bacteria enzima enzimas proteina orbita planeta estrella galaxia cometa luna sol gravedad quimica fisica biologia carbono oxigeno "+
+ "hidrogeno helio metal ion iones acido acidos base sal calor vapor gas gases liquido solido plasma nucleo cerebro neurona sangre hueso "+
+ "musculo fosil fosiles roca magma lava volcan sismo clima nube lluvia rayo iman imanes circuito voltaje materia especie celulas "+
+ "polen semilla raiz tallo hoja savia cromosoma mutacion evolucion quark boson espectro lente prisma optica sonido eco vacio "+
+ "molecula reaccion elemento isotopo radio sodio potasio calcio hierro cobre plata oro litio neon argon azufre fosforo ozono "+
+ "asteroide meteoro eclipse marea satelite cohete orbitas nebulosa pulsar quasar agujero tierra marte venus jupiter saturno urano neptuno").split(" "));
+
+/* ================= PREGUNTAS =================
+   Viven en preguntas.json (incluido en la app). Si config.js trae preguntasUrl,
+   la app descarga la versión más nueva y la guarda para usarla sin internet. */
+let PREGUNTAS_MDP = [], PREGUNTAS = [], VERSION_PREGUNTAS = "";
+function usarBanco(d){
+  const vids = {}; (d.videos||[]).forEach(v => vids[v.id] = v);
+  PREGUNTAS_MDP = (d.preguntas||[]).map(p => { const v = vids[p.video] || {};
+    return {...p, v: v.titulo || "", url: v.url || "", pend: v.publicado === false}; });
+  PREGUNTAS = d.generales || [];
+  if (d.canal) CANAL_URL = d.canal;
+  VERSION_PREGUNTAS = d.version || "";
+  if (d.inicioReto) EPOCA = fechaLocal(d.inicioReto);
+}
+function bancoMasNuevo(a,b){ return (!b || (a && (a.version||"") >= (b.version||""))) ? a : b; }
+async function cargarPreguntas(){
+  let local = null, cache = null;
+  try { local = await (await fetch("preguntas.json")).json(); } catch(e) {}
+  try { cache = JSON.parse(localStorage.getItem("mdp_banco") || "null"); } catch(e) {}
+  const mejor = bancoMasNuevo(cache, local);
+  if (mejor) usarBanco(mejor);
+  if (CFG.preguntasUrl) {               // actualización en segundo plano
+    const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 5000);
+    fetch(CFG.preguntasUrl + (CFG.preguntasUrl.includes("?") ? "&" : "?") + "t=" + Date.now(), {signal: ctl.signal, cache: "no-store"})
+      .then(r => r.ok ? r.json() : null).then(d => {
+        if (d && d.preguntas && d.preguntas.length && (!mejor || (d.version||"") >= (mejor.version||""))) {
+          try { localStorage.setItem("mdp_banco", JSON.stringify(d)); } catch(e) {}
+          usarBanco(d);
+        }
+      }).catch(() => {}).finally(() => clearTimeout(t));
+  }
+}
+
+/* ================= UTIL ================= */
+const $ = id => document.getElementById(id);
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function hoyKey(){const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+function diaN(){const d=new Date();d.setHours(0,0,0,0);return Math.max(1,Math.round((d-EPOCA)/864e5)+1)}
+function esMiercoles(){return new Date().getDay()===3}
+function seedDe(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+function pick(rng,pesos){let tot=0;for(const k in pesos)tot+=pesos[k];let r=rng()*tot;for(const k in pesos){r-=pesos[k];if(r<=0)return k}return Object.keys(pesos)[0]}
+function shuffle(a,rng=Math.random){for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function toast(m){const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),1800)}
+const store={get(k,d){try{const v=localStorage.getItem("mdp_"+k);return v?JSON.parse(v):d}catch(e){return d}},
+             set(k,v){try{localStorage.setItem("mdp_"+k,JSON.stringify(v))}catch(e){}}};
+function show(id){document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("on",s.id===id));window.scrollTo(0,0);if(window.Nativo)Nativo.banner(id==="s-home"||id==="s-final"||id==="s-ayuda")}
+document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{show(b.dataset.go);pintarHome()});
+
+const VOC={a:12,e:12,o:9,i:6,u:4};
+const CON={s:8,r:7,n:7,d:6,l:6,c:5,t:5,m:4,p:3,b:2,g:2,v:1.2,y:1,q:.8,h:1,f:1,z:.8,j:.8,"ñ":.6,x:.3};
+
+/* ================= DICCIONARIO ================= */
+let DIC = new Set(), LISTA = [];
+Promise.all([fetch("palabras.json").then(r=>r.json()).then(a=>{LISTA=a;DIC=new Set(a)}), cargarPreguntas()]).then(()=>{$("loading").remove();Nativo.iniciar().then(()=>Nativo.banner($("s-home").classList.contains("on"))).then(pintarLinks);
+  const c=codigoDeUrl(location.href);if(c){abrirReto(c);history.replaceState(null,"",location.pathname)}
+  Nativo.alAbrirLink(u=>{const k=codigoDeUrl(u);if(k)abrirReto(k)})})
+ .catch(()=>{$("loading").innerHTML='<div class="mute">No se pudo cargar el diccionario.</div>'});
+function norm(s){return s.toLowerCase().replace(/ñ/g,"\u0000").normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/\u0000/g,"ñ")}
+function cabe(w,cnt){const c={...cnt};for(const ch of w){if(!c[ch])return false;c[ch]--}return true}
+function mejoresPalabras(letras,n=6){const cnt={};letras.forEach(l=>cnt[l]=(cnt[l]||0)+1);
+  const r=[];for(const w of LISTA){if(w.length>=4&&cabe(w,cnt))r.push(w)}
+  r.sort((a,b)=>b.length-a.length||(CIENCIA.has(b)-CIENCIA.has(a)));return r.slice(0,n)}
+function esCiencia(w){return CIENCIA.has(w)||(w.endsWith("s")&&CIENCIA.has(w.slice(0,-1)))||(w.endsWith("es")&&CIENCIA.has(w.slice(0,-2)))}
+
+/* ================= SOLVER NÚMEROS ================= */
+function resolver(nums,target){
+  let best={d:Infinity,v:null,e:""};const vis=new Set();
+  function rec(items){
+    for(const it of items){const d=Math.abs(it.v-target);if(d<best.d){best={d,v:it.v,e:it.e};if(d===0)return true}}
+    if(items.length<2)return false;
+    const key=items.map(i=>i.v).sort((a,b)=>a-b).join(",");if(vis.has(key))return false;vis.add(key);
+    for(let i=0;i<items.length;i++)for(let j=i+1;j<items.length;j++){
+      let a=items[i],b=items[j];if(a.v<b.v)[a,b]=[b,a];
+      const rest=items.filter((_,k)=>k!==i&&k!==j);
+      const cands=[{v:a.v+b.v,e:`(${a.e} + ${b.e})`}];
+      if(a.v!==b.v)cands.push({v:a.v-b.v,e:`(${a.e} − ${b.e})`});
+      if(b.v!==1)cands.push({v:a.v*b.v,e:`${a.e} × ${b.e}`});
+      if(b.v!==1&&a.v%b.v===0)cands.push({v:a.v/b.v,e:`${a.e} ÷ ${b.e}`});
+      for(const c of cands)if(rec([...rest,c]))return true;
+    }return false}
+  rec(nums.map(v=>({v,e:String(v)})));
+  best.e=quitaPar(best.e);return best}
+function quitaPar(e){if(e[0]!=="(")return e;let d=0;for(let i=0;i<e.length;i++){if(e[i]==="(")d++;else if(e[i]===")"){d--;if(d===0&&i<e.length-1)return e}}return e.slice(1,-1)}
+
+/* ================= ESTADO ================= */
+let G=null, timer=null;
+function nuevaPartida(diario,semilla,rival){
+  const reto=!diario&&semilla!=null;
+  const rng=diario?mulberry32(seedDe("mdp"+hoyKey())):reto?mulberry32(semilla):Math.random;
+  const mult=(diario&&esMiercoles())?2:1;
+  // letras
+  let letras=null;
+  if(diario||reto){letras=[];for(let i=0;i<4;i++)letras.push(pick(rng,VOC));for(let i=0;i<5;i++)letras.push(pick(rng,CON));shuffle(letras,rng)}
+  // números
+  const grandes=shuffle([25,50,75,100],rng).slice(0,1+Math.floor(rng()*2));
+  const peq=[];while(peq.length<6-grandes.length)peq.push(1+Math.floor(rng()*10));
+  const nums=shuffle([...grandes,...peq],rng);const target=101+Math.floor(rng()*899);
+  const MDP_PUB=PREGUNTAS_MDP.filter(p=>!p.pend);const pool=diario?MDP_PUB:[...MDP_PUB,...PREGUNTAS];let preg=pool[Math.floor(rng()*pool.length)];
+  if(rival&&rival.i){const x=[...PREGUNTAS_MDP,...PREGUNTAS].find(q=>q.id===rival.i);if(x)preg=x}
+  G={diario,mult,ronda:0,pts:0,comodin:true,res:[],letras,nums,target,preg,reto:reto?{s:semilla,rival:rival||null}:null};
+  sigRonda();
+}
+const RONDAS=["letras","numeros","pregunta"];
+function sigRonda(){
+  if(G.ronda>=RONDAS.length)return final();
+  show("s-juego");$("g-ronda").textContent=`RONDA ${G.ronda+1}/3`+(G.mult>1?" ⚡x2":"");$("g-pts").textContent=G.pts+" pts";
+  ({letras:rondaLetras,numeros:rondaNumeros,pregunta:rondaPregunta})[RONDAS[G.ronda]]();
+}
+
+/* ---------- reloj ---------- */
+let tFin=0,tTot=0,onFin=null,pausa=0;
+function iniciarReloj(seg,cb){tTot=seg;tFin=performance.now()+seg*1000;onFin=cb;clearInterval(timer);timer=setInterval(tick,100);tick()}
+function restante(){return Math.max(0,(tFin-performance.now())/1000)}
+function tick(){if(pausa)return;const r=restante();$("g-t").textContent=Math.ceil(r);
+  $("g-arc").style.strokeDashoffset=238.76*(1-r/tTot);$("g-timer").classList.toggle("low",r<=10);
+  if(r<=0){pararReloj();onFin&&onFin(true)}}
+function pararReloj(){clearInterval(timer);timer=null}
+function bonoVel(){return Math.floor(restante()/BONO_CADA)}
+function btnComodin(){
+  const b=document.createElement("button");b.className="btn sec";b.textContent=`🎁 Comodín +${COMODIN_S} s (ver anuncio)`;
+  b.disabled=!G.comodin;b.onclick=async()=>{if(!G.comodin)return;b.disabled=true;
+    pausa=performance.now();
+    const simulado=()=>new Promise(res=>{const ov=$("ad-ov");ov.classList.add("on");let n=3;$("ad-t").textContent=n;
+      const h=setInterval(()=>{n--;$("ad-t").textContent=n;if(n<=0){clearInterval(h);ov.classList.remove("on");res(true)}},1000)});
+    const gano=await Nativo.anuncioRecompensa(simulado);
+    tFin+=(performance.now()-pausa);pausa=0;
+    if(gano){G.comodin=false;tFin+=COMODIN_S*1000;tTot+=COMODIN_S;Nativo.vibrar("ok");toast(`+${COMODIN_S} segundos`)}
+    else{b.disabled=false;toast("No hay anuncio disponible ahora; intenta en un momento")}};
+  return b}
+
+/* ---------- LETRAS ---------- */
+function rondaLetras(){
+  const body=$("g-body");body.innerHTML="";$("g-t").textContent=T_RONDA;$("g-arc").style.strokeDashoffset=0;$("g-timer").classList.remove("low");
+  if(G.letras)return jugarLetras();
+  const L=[];const tiles=document.createElement("div");tiles.className="tiles";body.append(tiles);
+  const info=document.createElement("div");info.className="mute center";info.style.textAlign="center";
+  info.textContent="Elige 9 letras: mínimo 3 vocales y 3 consonantes";body.append(info);
+  const row=document.createElement("div");row.className="row";
+  const bv=document.createElement("button");bv.className="btn";bv.textContent="Vocal";
+  const bc=document.createElement("button");bc.className="btn amar";bc.textContent="Consonante";row.append(bv,bc);body.append(row);
+  function pinta(){tiles.innerHTML="";for(let i=0;i<9;i++){const t=document.createElement("div");t.className="tile"+(L[i]?"":" empty");t.textContent=L[i]||"";tiles.append(t)}
+    const v=L.filter(x=>x in VOC).length,c=L.length-v,falt=9-L.length;bv.disabled=v>=6||falt<=Math.max(0,3-c);bc.disabled=c>=6||falt<=Math.max(0,3-v)}
+  function add(p){L.push(pick(Math.random,p));pinta();if(L.length===9){G.letras=L;setTimeout(jugarLetras,450)}}
+  bv.onclick=()=>add(VOC);bc.onclick=()=>add(CON);pinta();
+}
+function jugarLetras(){
+  const body=$("g-body");body.innerHTML="";let sel=[];
+  const word=document.createElement("div");word.className="word";
+  const tiles=document.createElement("div");tiles.className="tiles";
+  const row=document.createElement("div");row.className="row";
+  const bBorr=document.createElement("button");bBorr.className="btn sec";bBorr.textContent="⌫";
+  const bMez=document.createElement("button");bMez.className="btn sec";bMez.textContent="🔀";
+  const bLim=document.createElement("button");bLim.className="btn sec";bLim.textContent="Limpiar";row.append(bBorr,bMez,bLim);
+  const bOk=document.createElement("button");bOk.className="btn verde";bOk.textContent="✅ ¡Listo!";
+  body.append(word,tiles,row,bOk,btnComodin());
+  let orden=G.letras.map((_,i)=>i);
+  function pinta(){word.innerHTML=sel.length?sel.map(i=>G.letras[i]).join(""):'<span class="ph">Toca las letras para formar tu palabra</span>';
+    tiles.innerHTML="";orden.forEach(i=>{const t=document.createElement("div");t.className="tile"+(sel.includes(i)?" used":"");t.textContent=G.letras[i];
+      t.onclick=()=>{sel.push(i);Nativo.vibrar("toque");pinta()};tiles.append(t)})}
+  bBorr.onclick=()=>{sel.pop();pinta()};bLim.onclick=()=>{sel=[];pinta()};bMez.onclick=()=>{orden=shuffle(orden);pinta()};
+  bOk.onclick=()=>terminar(false);pinta();iniciarReloj(T_RONDA,terminar);
+  function terminar(tiempo){
+    pararReloj();const w=sel.map(i=>G.letras[i]).join("");const bono=tiempo?0:bonoVel();
+    const valida=w.length>=3&&DIC.has(w);let base=0,cien=0;Nativo.vibrar(valida?"ok":"error");
+    if(valida){base=w.length===9?18:w.length;if(esCiencia(w))cien=3}
+    const total=(valida?base+cien+bono:0)*G.mult;G.pts+=total;
+    const mejores=mejoresPalabras(G.letras);
+    G.res.push({tipo:"letras",ok:valida,len:valida?w.length:0,pts:total});
+    let h=`<div>Tu palabra: <b>${w?w.toUpperCase():"—"}</b> ${w?(valida?"✅":"❌ no está en el diccionario"):""}</div>`;
+    if(valida)h+=`<div>${base} por letras${cien?" + 3 de ciencia 🧪":""}${bono?` + ${bono} de velocidad ⏱️`:""}${G.mult>1?" × 2 ⚡":""} = <b>${total} pts</b></div>`;
+    else h+=`<div>0 pts</div>`;
+    h+=`<div style="margin-top:10px" class="mute">Las más largas posibles:</div><div class="lista">${mejores.map(m=>`<span class="chip">${m}${esCiencia(m)?" 🧪":""}</span>`).join("")}</div>`;
+    resultado(tiempo?"⏰ ¡Tiempo!":"🔤 Ronda de letras",h);
+  }
+}
+
+/* ---------- NÚMEROS ---------- */
+function rondaNumeros(){
+  const body=$("g-body");body.innerHTML="";
+  let tiles=G.nums.map((v,i)=>({id:i,v,e:String(v)})),hist=[],a=null,op=null,nid=100;
+  const tg=document.createElement("div");tg.className="target";tg.innerHTML=`<div class="mute">OBJETIVO</div><div class="big">${G.target}</div>`;
+  const grid=document.createElement("div");grid.className="nums";
+  const ops=document.createElement("div");ops.className="ops";
+  const hs=document.createElement("div");hs.className="hist";
+  const row=document.createElement("div");row.className="row";
+  const bUndo=document.createElement("button");bUndo.className="btn sec";bUndo.textContent="↩️ Deshacer";
+  const bReset=document.createElement("button");bReset.className="btn sec";bReset.textContent="Reiniciar";row.append(bUndo,bReset);
+  const bOk=document.createElement("button");bOk.className="btn verde";
+  body.append(tg,grid,ops,hs,row,bOk,btnComodin());
+  const OPS=["+","−","×","÷"];let pasos=[];
+  function mejor(){return tiles.reduce((m,t)=>Math.abs(t.v-G.target)<Math.abs(m.v-G.target)?t:m)}
+  function pinta(nuevo){grid.innerHTML="";tiles.forEach(t=>{const d=document.createElement("div");d.className="num"+(a===t.id?" sel":"")+(nuevo===t.id?" nuevo":"");d.textContent=t.v;
+      d.onclick=()=>tapNum(t.id);grid.append(d)});
+    ops.innerHTML="";OPS.forEach(o=>{const d=document.createElement("div");d.className="op"+(op===o?" sel":"");d.textContent=o;d.onclick=()=>{if(a===null)return toast("Primero toca un número");op=o;pinta()};ops.append(d)});
+    hs.textContent=pasos.slice(-2).join("   ·   ");const m=mejor();bOk.textContent=`✅ ¡Listo! (mejor: ${m.v}, a ${Math.abs(m.v-G.target)})`}
+  function tapNum(id){Nativo.vibrar("toque");
+    if(a===null||op===null||a===id){a=(a===id?null:id);op=null;return pinta()}
+    const A=tiles.find(t=>t.id===a),B=tiles.find(t=>t.id===id);let v;
+    if(op==="+")v=A.v+B.v;else if(op==="×")v=A.v*B.v;else if(op==="−")v=A.v-B.v;else v=A.v/B.v;
+    if(op==="−"&&v<=0)return toast("El resultado debe ser positivo");
+    if(op==="÷"&&!Number.isInteger(v))return toast("La división debe ser exacta");
+    hist.push({tiles:tiles.map(t=>({...t})),pasos:[...pasos]});
+    const n={id:nid++,v,e:`(${A.e} ${op} ${B.e})`};pasos.push(`${A.v} ${op} ${B.v} = ${v}`);
+    tiles=tiles.map(t=>t.id===B.id?n:t).filter(t=>t.id!==A.id);a=null;op=null;pinta(n.id);
+    if(v===G.target){toast("🎯 ¡Exacto!");Nativo.vibrar("ok")}
+  }
+  bUndo.onclick=()=>{const h=hist.pop();if(!h)return;tiles=h.tiles;pasos=h.pasos;a=null;op=null;pinta()};
+  bReset.onclick=()=>{if(!hist.length)return;tiles=hist[0].tiles;pasos=[];hist=[];a=null;op=null;pinta()};
+  bOk.onclick=()=>terminar(false);pinta();iniciarReloj(T_RONDA,terminar);
+  function terminar(tiempo){
+    pararReloj();const m=mejor(),d=Math.abs(m.v-G.target);const bono=tiempo?0:bonoVel();
+    const base=d===0?10:d<=5?7:d<=10?5:0;const total=(base?base+bono:0)*G.mult;G.pts+=total;
+    G.res.push({tipo:"numeros",d,pts:total});
+    const sol=resolver(G.nums,G.target);
+    let h=`<div>Tu resultado: <b>${m.v}</b> (a ${d} del ${G.target})</div>`;
+    h+=base?`<div>${base} por cercanía${bono?` + ${bono} de velocidad ⏱️`:""}${G.mult>1?" × 2 ⚡":""} = <b>${total} pts</b></div>`:"<div>0 pts (más de 10 de distancia)</div>";
+    if(pasos.length)h+=`<div class="mute" style="margin-top:6px">${pasos.join("<br>")}</div>`;
+    h+=`<div style="margin-top:10px" class="mute">${sol.d===0?"Una solución exacta:":"Lo más cerca posible ("+sol.v+"):"}</div><div class="chip" style="display:inline-block;margin-top:6px;text-transform:none">${sol.e} = ${sol.v}</div>`;
+    resultado(tiempo?"⏰ ¡Tiempo!":"🔢 Ronda de números",h);
+  }
+}
+
+/* ---------- PREGUNTA ---------- */
+function rondaPregunta(){
+  const body=$("g-body");body.innerHTML="";const P=G.preg;
+  const q=document.createElement("div");q.className="card";q.innerHTML=`<div class="mute" style="margin-bottom:6px">🧪 PREGUNTA MDP${P.v?" · Del video: <b>"+P.v+"</b>":""}</div><div class="q">${P.q}</div>`;
+  const opts=document.createElement("div");opts.className="opts";body.append(q,opts);
+  const idx=shuffle([0,1,2,3]);let resp=false;
+  idx.forEach(i=>{const d=document.createElement("div");d.className="opt";d.textContent=P.o[i];d.dataset.i=i;d.onclick=()=>terminar(false,i);opts.append(d)});
+  iniciarReloj(T_PREGUNTA,()=>terminar(true,-1));
+  function terminar(tiempo,i){if(resp)return;resp=true;pararReloj();const ok=i===P.c;Nativo.vibrar(ok?"ok":"error");const bono=(!tiempo&&ok)?bonoVel():0;
+    [...opts.children].forEach(d=>{const k=+d.dataset.i;if(k===P.c)d.classList.add("ok");else if(k===i)d.classList.add("bad")});
+    const total=ok?(10+bono)*G.mult:0;G.pts+=total;G.res.push({tipo:"pregunta",ok,pts:total});
+    setTimeout(()=>resultado(tiempo?"⏰ ¡Tiempo!":ok?"🧪 ¡Correcto!":"🧪 Incorrecto",
+      `<div><b>${P.o[P.c]}</b></div><div style="margin-top:6px">${P.e}</div><div style="margin-top:10px">${ok?`10${bono?` + ${bono} de velocidad ⏱️`:""}${G.mult>1?" × 2 ⚡":""} = <b>${total} pts</b>`:"0 pts"}</div>
+       <a class="btn sec" style="display:block;text-decoration:none;text-align:center;margin-top:12px" href="${P.url||CANAL_URL}" target="_blank" rel="noopener">▶️ ${P.url?"Ver el video completo":"¿Quieres saber más? Entra al canal MDP"}</a>`),900)}
+}
+
+/* ---------- RESULTADOS ---------- */
+function resultado(tit,html){$("r-tit").textContent=tit;$("r-body").innerHTML=html;show("s-ronda");
+  $("r-next").textContent=G.ronda===RONDAS.length-1?"Ver resultado final 🏁":"Siguiente ronda ▶";
+  $("r-next").onclick=()=>{G.ronda++;sigRonda()}}
+function textoCompartir(){
+  const [l,n,p]=G.res;
+  const sq=l.ok?"🟦".repeat(l.len)+"⬜".repeat(9-l.len):"🟥"+"⬜".repeat(8);
+  const ne=n.d===0?"🎯 exacto":n.d<=5?`🟨 a ${n.d}`:n.d<=10?`🟧 a ${n.d}`:"🟥";
+  if(G.reto)return "";
+  return `${G.diario?`Reto MDP #${diaN()}`:"Reto MDP (libre)"}${G.mult>1?" ⚡x2":""}\n🔤 ${sq}\n🔢 ${ne}\n🧪 ${p.ok?"✅":"❌"}\n🏆 ${G.pts} pts\n¿Me ganas? Miércoles de Preguntas`}
+function final(){
+  const txt=textoCompartir();$("f-pts").textContent=G.pts;$("f-share").textContent=txt;$("f-video").href=G.preg.url||CANAL_URL;$("f-video").textContent=G.preg.url?"▶️ Ver el video de la pregunta":"▶️ Ver el canal MDP";
+  const st=store.get("stats",{racha:0,mejor:0,jug:0,ultimo:null});st.jug++;st.mejor=Math.max(st.mejor,G.pts);
+  if(G.diario){const ayer=new Date();ayer.setDate(ayer.getDate()-1);const ak=ayer.getFullYear()+"-"+(ayer.getMonth()+1)+"-"+ayer.getDate();
+    st.racha=(st.ultimo===ak)?st.racha+1:(st.ultimo===hoyKey()?st.racha:1);st.ultimo=hoyKey();store.set("diario_"+hoyKey(),{pts:G.pts,txt,url:G.preg.url||""})}
+  store.set("stats",st);$("f-next").textContent=G.diario?"Nuevo reto mañana. ¡Cuida tu racha! 🔥":"";
+  $("f-reto").style.display="none";$("f-copiar").textContent="📤 Compartir resultado";
+  if(G.reto){const yo={n:apodo(),p:G.pts,r:G.res.map(x=>x.pts),i:G.preg.id};store.set("reto_"+G.reto.s,{yo,rival:G.reto.rival});pintarReto(G.reto.s,yo,G.reto.rival)}
+  show("s-final")}
+$("f-copiar").onclick=async()=>{const r=await Nativo.compartir($("f-share").textContent);
+  if(r==="copiado")toast("¡Copiado! Pégalo en WhatsApp o redes");else if(r==="error")toast("No se pudo compartir; selecciónalo a mano")};
+
+/* ---------- RETA A UN AMIGO (sin servidor: el reto viaja en el link) ---------- */
+const RETO_WEB=CFG.retoUrl||"https://buzoxahn.github.io/reto-mdp/jugar/";
+const PKG="com.miercolesdepreguntas.retomdp";
+function b64e(o){const b=new TextEncoder().encode(JSON.stringify(o));let t="";b.forEach(x=>t+=String.fromCharCode(x));return btoa(t).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+function b64d(t){try{t=t.replace(/-/g,"+").replace(/_/g,"/");const b=Uint8Array.from(atob(t),c=>c.charCodeAt(0));const o=JSON.parse(new TextDecoder().decode(b));
+  if(!Number.isInteger(o.s)||typeof o.p!=="number"||!Array.isArray(o.r))return null;o.n=String(o.n||"Alguien").slice(0,15);return o}catch(e){return null}}
+function codigoDeUrl(u){try{return new URL(u).searchParams.get("r")}catch(e){return null}}
+function linkReto(o){return RETO_WEB+"?r="+b64e({v:1,s:o.s,n:o.n,p:o.p,r:o.r,i:o.i})}
+function apodo(){return store.get("apodo","")}
+function pedirApodo(cb){const ov=$("apodo-ov"),inp=$("apodo-in");inp.value=apodo();ov.classList.add("on");setTimeout(()=>inp.focus(),50);
+  const listo=()=>{const v=inp.value.replace(/[<>]/g,"").trim().slice(0,15);if(v.length<2)return toast("Escribe al menos 2 letras");store.set("apodo",v);ov.classList.remove("on");cb()};
+  $("apodo-ok").onclick=listo;inp.onkeydown=e=>{if(e.key==="Enter")listo()};$("apodo-no").onclick=()=>ov.classList.remove("on")}
+function conApodo(cb){apodo()?cb():pedirApodo(cb)}
+function esc(t){return String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function pintarReto(s,yo,rival){
+  const f=$("f-reto");f.style.display="block";let txt;
+  if(!rival){f.innerHTML=`<b>⚔️ Reto listo</b><div class="mute" style="margin-top:6px">Manda el link: tu amigo jugará las mismas letras, números y pregunta. Gana quien haga más puntos.</div>`;
+    txt=`⚔️ ¡Te reto en Reto MDP!\n${yo.n} hizo ${yo.p} pts con estas letras, números y pregunta de ciencia.\n¿Me ganas? 👉 ${linkReto({s,...yo})}`;
+    $("f-copiar").textContent="📤 Enviar reto";}
+  else{const g=yo.p>rival.p,e=yo.p===rival.p,fila=(lab,a,b)=>`<div class="${a>b?"gana":""}">${a}</div><div class="lab">${lab}</div><div class="${b>a?"gana":""}">${b}</div>`;
+    f.innerHTML=`<div style="font-size:20px;font-weight:700;margin-bottom:10px">${e?"🤝 ¡Empate!":g?"🏆 ¡Ganaste!":"😅 Te ganaron"}</div>
+     <div class="vs"><div class="nom">${esc(yo.n)}</div><div></div><div class="nom">${esc(rival.n)}</div>
+     <div class="tot ${g?"gana":""}">${yo.p}</div><div class="lab">vs</div><div class="tot ${!g&&!e?"gana":""}">${rival.p}</div>
+     ${fila("🔤",yo.r[0]||0,rival.r[0]||0)}${fila("🔢",yo.r[1]||0,rival.r[1]||0)}${fila("🧪",yo.r[2]||0,rival.r[2]||0)}</div>`;
+    txt=`⚔️ Reto MDP: ${yo.n} ${yo.p} vs ${rival.n} ${rival.p}\n${e?"¡Empate! 🤝":g?`¡Le gané a ${rival.n}! 🏆`:`${rival.n} me ganó… por ahora 😤`}\nJuega estas mismas letras y números 👉 ${linkReto({s,...yo})}`;
+    $("f-copiar").textContent=g?"📤 Presumir resultado":"📤 Pedir revancha";}
+  $("f-share").textContent=txt;$("f-video").href=CANAL_URL;$("f-video").textContent="▶️ Ver el canal MDP";$("f-next").textContent=""}
+function abrirReto(cod){const R=b64d(cod||"");if(!R)return toast("Ese link de reto no es válido");
+  const hecho=store.get("reto_"+R.s,null);
+  if(hecho&&hecho.yo){ // ya jugué esta partida: solo comparo
+    if(hecho.yo.n===R.n&&hecho.yo.p===R.p)return toast("Ese es tu propio reto: mándaselo a un amigo");
+    store.set("reto_"+R.s,{...hecho,rival:R});$("f-pts").textContent=hecho.yo.p;$("f-copiar").textContent="📤 Compartir resultado";pintarReto(R.s,hecho.yo,R);return show("s-final")}
+  $("reto-tit").textContent=`¡${R.n} te reta!`;
+  $("reto-txt").innerHTML=`Hizo <b style="color:var(--amar);font-size:22px">${R.p} pts</b>.<br><span class="mute">Jugarás las mismas letras, números y pregunta. ¿Le ganas?</span>`;
+  const enAndroidWeb=!Nativo.esNativo&&/Android/i.test(navigator.userAgent);
+  $("reto-app").style.display=enAndroidWeb?"block":"none";
+  $("reto-app").href=`intent://reto?r=${cod}#Intent;scheme=retomdp;package=${PKG};end`;
+  $("reto-ov").classList.add("on");
+  $("reto-no").onclick=()=>$("reto-ov").classList.remove("on");
+  $("reto-si").onclick=()=>{$("reto-ov").classList.remove("on");conApodo(()=>nuevaPartida(false,R.s,R))}}
+$("b-retar").onclick=()=>conApodo(()=>nuevaPartida(false,Math.floor(Math.random()*2**31)));
+
+/* ---------- INICIO ---------- */
+function pintarHome(){const st=store.get("stats",{racha:0,mejor:0,jug:0});$("st-racha").textContent=st.racha;$("st-mejor").textContent=st.mejor;$("st-jug").textContent=st.jug;
+  $("dia-n").textContent="#"+diaN();$("miercoles").style.display=esMiercoles()?"block":"none";
+  const hecho=store.get("diario_"+hoyKey(),null);$("b-diario").innerHTML=hecho?`✅ Reto de hoy: ${hecho.pts} pts (ver)`:`🗓️ Reto del día <span>#${diaN()}</span>`}
+$("b-diario").onclick=()=>{const hecho=store.get("diario_"+hoyKey(),null);
+  if(hecho){$("f-reto").style.display="none";$("f-copiar").textContent="📤 Compartir resultado";$("f-pts").textContent=hecho.pts;$("f-share").textContent=hecho.txt;$("f-video").href=hecho.url||CANAL_URL;$("f-video").textContent=hecho.url?"▶️ Ver el video de la pregunta":"▶️ Ver el canal MDP";$("f-next").textContent="Ya jugaste hoy. Nuevo reto mañana. 🔥";return show("s-final")}
+  nuevaPartida(true)};
+$("b-libre").onclick=()=>nuevaPartida(false);
+$("b-ayuda").onclick=()=>show("s-ayuda");
+function pintarLinks(){$("l-canal").href=CANAL_URL;
+  if(CFG.privacidadUrl)$("l-priv").href=CFG.privacidadUrl;else $("l-priv").style.display="none";
+  $("l-opc").style.display=Nativo.privacidadRequerida?"inline":"none"}
+$("l-opc").onclick=e=>{e.preventDefault();Nativo.opcionesPrivacidad()};
+if(Nativo.esNativo)document.body.classList.add("nativo");
+pintarLinks();pintarHome();
+</script>
+</body>
+</html>
